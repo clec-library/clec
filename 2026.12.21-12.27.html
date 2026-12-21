@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CLEC多群本周日报 · 2026-12-21～2026-12-27</title>
+<style>
+
+
+
+:root{
+  --bg:#f4f6f8; --card:#ffffff; --ink:#1f2a37; --ink-soft:#5b6573;
+  --line:#e7ebf0; --brand:#0f9d76; --brand-2:#10b981; --gold:#d99a17;
+  --red:#e23b3b; --blue:#2f6df0; --violet:#7c5cd6;
+  --shadow:0 10px 30px rgba(20,40,60,.08); --radius:18px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:840px;margin:0 auto;padding:20px 16px 48px}
+.hero{
+  background:linear-gradient(135deg,#0f9d76 0%,#10b981 55%,#34d399 100%);
+  color:#fff;border-radius:var(--radius);padding:28px 26px 24px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;
+  background:rgba(255,255,255,.12);border-radius:50%}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);
+  backdrop-filter:blur(8px);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.04em}
+.hero h1{margin:14px 0 6px;font-size:26px;font-weight:800;letter-spacing:.02em}
+.hero .sub{opacity:.92;font-size:14px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.28);
+  padding:6px 12px;border-radius:999px;font-size:12.5px;backdrop-filter:blur(6px)}
+.slogan{
+  margin:16px 0 8px;background:#fff8e8;border-left:4px solid var(--gold);
+  border-radius:12px;padding:14px 16px;color:#7a5a10;font-weight:700;font-size:15px;
+  box-shadow:0 4px 14px rgba(217,154,23,.08)}
+.partial{
+  margin:12px 0 0;background:#f0f7ff;border:1px dashed #b7d0f5;border-radius:12px;
+  padding:10px 14px;font-size:13px;color:#35598c}
+.section{
+  background:var(--card);border-radius:var(--radius);padding:22px 22px 18px;
+  margin-top:16px;box-shadow:var(--shadow);border:1px solid rgba(231,235,240,.8)}
+.sec-head{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head .idx{font-weight:800;font-size:13px;letter-spacing:.08em;opacity:.75}
+.sec-head .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.sec-head h2{margin:0;font-size:18px;font-weight:800;flex:1}
+.sec-head .sdesc{font-size:12px;color:var(--ink-soft);letter-spacing:.06em}
+.c1 .dot{background:#0f9d76} .c2 .dot{background:#2f6df0} .c3 .dot{background:#d99a17}
+.c4 .dot{background:#7c5cd6} .c5 .dot{background:#0ea5e9} .c6 .dot{background:#ec4899}
+.disc{font-size:12px;color:var(--ink-soft);background:#f7faf9;border:1px dashed #cde8dc;
+  border-radius:10px;padding:8px 12px;margin:0 0 14px}
+.hl{background:linear-gradient(180deg,transparent 60%,rgba(16,185,129,.28) 60%);font-weight:700;color:#0b7a5a}
+.topic{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;background:#fff}
+.topic:last-child{margin-bottom:0}
+.topic h3{margin:0 0 6px;font-size:15.5px;font-weight:800}
+.topic .meta{font-size:12px;color:var(--ink-soft);margin-bottom:8px}
+.topic p{margin:0 0 8px;font-size:13.5px;color:var(--ink-soft)}
+.topic p:last-child{margin-bottom:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.tag{font-size:11px;padding:2px 8px;border-radius:999px;font-weight:700}
+.tag.r{background:#fee2e2;color:#b91c1c}.tag.b{background:#dbeafe;color:#1d4ed8}
+.tag.p{background:#fce7f3;color:#be185d}.tag.v{background:#ede9fe;color:#6d28d9}
+.tag.g{background:#d1fae5;color:#047857}.tag.y{background:#fef3c7;color:#b45309}
+.quote{margin:8px 0 0;padding:10px 12px;background:#fff8e8;border-left:3px solid var(--gold);
+  border-radius:0 10px 10px 0;color:#8a6514;font-size:13px}
+.quote::before{content:"「金句」 ";font-weight:800;color:var(--gold);font-size:11px}
+ol.view,ol.qa,ol.link{margin:0;padding-left:22px}
+ol.view li,ol.qa li,ol.link li{margin-bottom:12px;padding-left:4px}
+ol.view li strong,ol.qa li strong,ol.link li strong{color:var(--ink);font-size:14.5px}
+.muted{color:var(--ink-soft);font-size:13.5px;display:block;margin-top:4px}
+.summary{
+  background:linear-gradient(135deg,#ecfdf5,#f0fdf4);border:1px solid #bbf7d0;
+  border-radius:14px;padding:16px 18px;font-size:15px;font-weight:700;color:#065f46;line-height:1.7}
+.learn{background:#fdf9f0 !important;border-color:#f0e6d2}
+.learn-lead{font-size:13.5px;color:var(--ink-soft);margin:0 0 12px}
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lgrid>.litem:only-child{grid-column:1/-1}
+.litem{background:#fff;border:1px solid #f0e6d2;border-radius:12px;padding:12px}
+.litem .name{display:block;color:var(--brand);font-weight:800;font-size:13px;margin-bottom:4px}
+.litem a{color:#b84c2e;text-decoration:none;border-bottom:1px dashed #b84c2e;font-size:12.5px;word-break:break-all}
+.litem a:hover{border-bottom-style:solid}
+.litem .plain{font-size:12.5px;color:#7c5a48}
+.learn-foot{margin-top:16px;padding-top:14px;border-top:1px dashed #e8d9b8;font-size:13px;color:#6b5a3e}
+.learn-foot .note{margin-top:8px;font-size:12px;color:#9a7b55}
+.foot{
+  margin-top:18px;background:linear-gradient(135deg,#0f9d76,#10b981);
+  color:#fff;border-radius:var(--radius);padding:26px 22px;text-align:center;box-shadow:var(--shadow)}
+.foot .big{font-size:18px;font-weight:800;margin:0 0 10px;line-height:1.5}
+.foot .small{font-size:12.5px;opacity:.92;margin:0}
+.source{text-align:center;font-size:11.5px;color:#94a3b8;margin-top:14px;padding:0 8px}
+.empty{font-size:13.5px;color:var(--ink-soft);margin:0}
+.msg{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0}
+.msg .who{font-size:12px;color:var(--ink-soft);margin-bottom:4px}
+.msg .who b{color:var(--ink)}
+.msg .body{font-size:13px;color:#334155;white-space:pre-wrap}
+@media (max-width:640px){
+  .lgrid{grid-template-columns:1fr}
+  .hero{padding:22px 18px}
+  .hero h1{font-size:22px}
+  .section{padding:18px 14px}
+}
+
+.sec-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;color:#fff;font-weight:800;font-size:14px;flex-shrink:0;box-shadow:0 4px 10px rgba(0,0,0,.12)}
+.n1{background:#0ea5e9}.n2{background:#ec4899}.n3{background:#0f9d76}.n4{background:#2f6df0}.n5{background:#d99a17}.n6{background:#e08a12}.n7{background:#7c5cd6}.n8{background:#d99a17}
+.tl{position:relative;padding-left:22px;border-left:2px solid #e2e8f0;margin-left:6px}
+.ev{position:relative;margin-bottom:16px}
+.ev::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:#2f6df0;border:2px solid #fff;box-shadow:0 0 0 2px #2f6df0}
+.ev.hot::before{background:#ec4899;box-shadow:0 0 0 2px #ec4899}.ev.know::before{background:#8b5cf6;box-shadow:0 0 0 2px #8b5cf6}
+.ev .t{font-size:12px;color:#0ea5e9;font-weight:700}.ev h3{margin:2px 0 4px;font-size:15px;font-weight:800}.ev p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+details.ctx,details{
+  margin-top:8px;background:#fff;border:1px solid #d7e8e1;border-radius:12px;
+  box-shadow:0 2px 8px rgba(15,157,118,.06);overflow:hidden}
+details[open]{border-color:#b7dccf;box-shadow:0 4px 14px rgba(15,157,118,.10)}
+summary{
+  cursor:pointer;font-size:12.5px;color:#0f9d76;font-weight:700;list-style:none;
+  padding:10px 12px;background:linear-gradient(180deg,#f3fbf8,#eef8f4);
+  border-bottom:1px solid transparent;display:flex;align-items:center;gap:2px}
+details[open] summary{border-bottom-color:#d7e8e1;background:linear-gradient(180deg,#eaf7f1,#e3f3ec)}
+summary::-webkit-details-marker{display:none}
+.arr{display:inline-block;transition:transform .2s;margin-right:4px}details[open] .arr{transform:rotate(90deg)}
+.orig{
+  background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;
+  padding:10px 12px;margin:10px 12px 12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.rm{padding:6px 0;border-bottom:1px dashed #e5e7eb}.rm:last-of-type{border-bottom:0}
+.rm .who{font-weight:800;font-size:13px}.rm .when{color:#94a3b8;font-size:12px;margin-left:6px}.rm .txt{display:block;color:#1f2a37;font-size:13px;margin-top:2px}
+.w0,.c0{color:#0f9d76}.w1,.c1{color:#2f6df0}.w2,.c2{color:#c2410c}.w3,.c3{color:#7c5cd6}.w4,.c4{color:#db2777}.c5{color:#0891b2}.c6{color:#ca8a04}.c7{color:#4f46e5}
+.who-palette .who,.rm .who{font-weight:800}
+.rm .who.c0{color:#0f9d76}.rm .who.c1{color:#2f6df0}.rm .who.c2{color:#c2410c}
+.rm .who.c3{color:#7c5cd6}.rm .who.c4{color:#db2777}.rm .who.c5{color:#0891b2}
+.rm .who.c6{color:#ca8a04}.rm .who.c7{color:#4f46e5}.who-unknown{display:inline-block;font-weight:400;font-size:11px;color:#94a3b8;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:0 7px;line-height:1.6;vertical-align:middle;margin-right:2px}
+.mtag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;
+  background:#eef2ff;color:#4338ca;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.mtag.img{background:#fce7f3;color:#be185d}.mtag.file{background:#ecfdf5;color:#047857}
+.mtag.link{background:#e0f2fe;color:#0369a1;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.more-orig{font-size:12px;color:#64748b;padding:6px 0 2px;font-weight:600}
+summary{min-height:40px}
+.orignote{font-size:11.5px;color:#94a3b8;margin-top:6px}
+.rank{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#ec4899;color:#fff;font-weight:800;font-size:12px;align-items:center;justify-content:center;margin-right:6px}
+.lbl{font-size:11px;padding:1px 8px;border-radius:999px;font-weight:800;margin-right:6px}.lbl.w{background:#fef3c7;color:#b45309}.lbl.x{background:#fee2e2;color:#b91c1c}
+.red{color:#e23b3b;font-weight:700}
+.disclaimer{margin-top:14px;font-size:12px;color:#64748b;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:10px;padding:10px 12px}
+.opbox{margin-top:10px;background:#fff7ed;border-left:3px solid #d99a17;padding:8px 12px;border-radius:0 10px 10px 0;font-size:13px;color:#7c4a03}
+
+.tabs{
+  position:sticky;top:0;z-index:50;display:flex;gap:8px;flex-wrap:wrap;
+  background:rgba(244,246,248,.86);backdrop-filter:blur(12px);
+  padding:12px 0 10px;margin:0 0 8px;border-bottom:1px solid rgba(231,235,240,.9)}
+.tabs button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:all .15s}
+.tabs button.active{
+  background:linear-gradient(135deg,#0f9d76,#10b981);color:#fff;border-color:transparent;
+  box-shadow:0 6px 16px rgba(15,157,118,.25)}
+.tabs button .short{display:inline}
+.tabs button .full{display:none !important}
+.panel{display:none;animation:fade .25s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+
+.collection-note{
+  margin:12px 0 0;background:#f0f7ff;border:1px dashed #b7d0f5;border-radius:12px;
+  padding:10px 14px;font-size:13px;color:#35598c}
+.date-tabs{margin-top:8px}
+.date-tabs button{min-width:108px}
+.date-panel{display:none;animation:fade .25s ease}
+.date-panel.active{display:block}
+.date-panel > .group-tabs{position:sticky;top:var(--date-nav-height,0px);z-index:90;background:#f4f6f8}
+
+</style><!--jump-css-v1--><style>
+.jump{margin-top:10px}
+.jtip{margin:0 0 10px;background:#fff7ed;border-left:3px solid #d99a17;padding:8px 12px;border-radius:0 10px 10px 0;font-size:13px;color:#7c4a03;font-weight:700}
+.jseg{all:unset;box-sizing:border-box;display:flex;align-items:stretch;gap:12px;width:100%;padding:10px 14px 10px 10px;margin-bottom:8px;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s;font-family:inherit}
+.jseg:last-child{margin-bottom:0}.jseg:active{transform:scale(.99)}
+.jmk{flex:0 0 24px;width:24px;min-height:52px;border-radius:8px;color:#fff;font-size:12.5px;font-weight:800;line-height:1;letter-spacing:2px;writing-mode:vertical-rl;text-orientation:upright;display:flex;align-items:center;justify-content:center;padding:6px 0;box-sizing:border-box}
+.jt{flex:1;min-width:0;display:block;align-self:center}
+.jtm{display:inline-block;margin-bottom:3px;font-variant-numeric:tabular-nums}
+.jseg h3{margin:0 0 4px;font-size:15px;font-weight:800;color:#0b7a5a;line-height:1.65}
+.jseg p{margin:0;font-size:13.5px;color:var(--ink-soft,#6b7280);line-height:1.65}
+.jseg.on{background:#ecfdf5;border-color:#0f9d76;box-shadow:0 4px 14px rgba(15,157,118,.12)}
+.jseg.on .jh{background:linear-gradient(180deg,transparent 60%,rgba(16,185,129,.28) 60%);color:#0b7a5a}
+.jseg.on .jtm{background:#0f9d76;color:#fff}
+.jseg.on .jtm::after{content:" 正在播"}
+.jseg:focus-visible{outline:2px solid #0f9d76;outline-offset:2px}
+</style></head>
+<body>
+<div class="wrap">
+<div class="collection-note">ℹ️ 本周日报合集：默认打开最新一天，点日期可回溯本周每天四群完整日报与语音。</div>
+<nav class="tabs date-tabs" id="date-tabs"><button class="active" data-date="20261221"><span class="short">12-21 周一</span></button></nav>
+<section class="date-panel active" id="date-20261221" data-date="20261221">
+<nav class="tabs group-tabs"><button class="active" data-group="1" data-date="20261221"><span class="short">1群</span></button><button data-group="2" data-date="20261221"><span class="short">2群</span></button><button data-group="3" data-date="20261221"><span class="short">3群</span></button><button data-group="4" data-date="20261221"><span class="short">花钱艺术</span></button></nav>
+<section class="panel group-panel active" data-group="1" id="g-1-1221">
+<div class="hero"><span class="badge">📈 微信群日报 · DAILY</span><h1>CLEC世界粉丝1群日报</h1><div class="sub">James 老师🇨🇳纳指投资粉丝群</div><div class="chips"><span class="chip">📅 2026-12-21</span><span class="chip">⏰ 08:04 ~ 16:51</span><span class="chip">💬 约 80 条消息</span></div></div>
+<div class="slogan">富有是天赋，快乐是人权，有钱就买，打死不卖！</div>
+<div class="audio-bar" style="margin:12px 0;padding:10px 12px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;font-size:14px;color:#0f9d76">🎧 今日语音播报（约3分59秒）· 播报者：云扬<br><audio id="au-2026-12-21-g1" controls preload="none" style="width:100%" src="audio/2026-12-21-g1.mp3"></audio><div class="jump" data-audio="au-2026-12-21-g1"><div class="jtip">👇 点下面任意一段，直接跳到那里听</div><button type="button" class="jseg" data-t="0.0"><span class="jmk" style="background:#0ea5e9">开场</span><span class="jt"><span class="tag g jtm">▶ 0:00</span><h3><span class="jh">今天的全貌</span></h3><p>展开讲四件：算力窗口、储蓄率、找书、回本</p></span></button><button type="button" class="jseg" data-t="41.0"><span class="jmk" style="background:#ec4899">第一件</span><span class="jt"><span class="tag g jtm">▶ 0:41</span><h3><span class="jh">算力五年窗口</span></h3><p>结论是：窗口不等人</p></span></button><button type="button" class="jseg" data-t="81.9"><span class="jmk" style="background:#0f9d76">第二件</span><span class="jt"><span class="tag g jtm">▶ 1:21</span><h3><span class="jh">瑞儿谈储蓄率</span></h3><p>结论是：能掌控的先掌控</p></span></button><button type="button" class="jseg" data-t="112.0"><span class="jmk" style="background:#2f6df0">第三件</span><span class="jt"><span class="tag g jtm">▶ 1:51</span><h3><span class="jh">长期买进有求必应</span></h3><p>结论是：群的价值在互助</p></span></button><button type="button" class="jseg" data-t="140.5"><span class="jmk" style="background:#d99a17">第四件</span><span class="jt"><span class="tag g jtm">▶ 2:20</span><h3><span class="jh">场内爆发回本</span></h3><p>结论是：主要是得在场</p></span></button><button type="button" class="jseg" data-t="172.3"><span class="jmk" style="background:#7c5cd6">补充</span><span class="jt"><span class="tag g jtm">▶ 2:52</span><h3><span class="jh">补充几句今天的细节</span></h3><p>演讲、五年之问与扭亏</p></span></button><button type="button" class="jseg" data-t="200.8"><span class="jmk" style="background:#7c5cd6">其余</span><span class="jt"><span class="tag g jtm">▶ 3:20</span><h3><span class="jh">其余几件，一句带过</span></h3><p>不看盘岁月静好</p></span></button><button type="button" class="jseg" data-t="211.9"><span class="jmk" style="background:#e8590c">回访</span><span class="jt"><span class="tag g jtm">▶ 3:31</span><h3><span class="jh">最后说说回访</span></h3><p>第十一期海报再贴，有新进展</p></span></button><button type="button" class="jseg" data-t="223.0"><span class="jmk" style="background:#0b7a5a">收尾</span><span class="jt"><span class="tag g jtm">▶ 3:43</span><h3><span class="jh">收个尾</span></h3><p>窗口、储蓄、在场</p></span></button></div></div>
+<div class="section c5"><div class="sec-head"><span class="sec-num n1">01</span><h2>今日大事记</h2><span class="sdesc">TIMELINE</span></div><div class="tl">
+<div class="ev"><div class="t">08:15–08:36 · 早上</div><h3>AI算力五年窗口：留够现金，抓紧上车</h3><p>08:15南京的green贴出老师的帖子：上两代人靠土地与房产形成有产与无产的分化，AI时代普通人只能通过持有QQQ等资产间接持有算力，未来只剩五年窗口，晚一年差距甚大。08:31他说老师已经不止一次喊大家抓紧时间上车，武汉的Vasil接了一句留够现金、梭哈未来。周一一早，一群先把窗口期的紧迫感摆上桌。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c1">南京-green</span><span class="when">08:22</span><span class="txt">在AI时代，拥有AI算力的人就会掌控一切。普通人只能通过持有QQQ等资产，间接持有算力</span></div>
+<div class="rm"><span class="who c1">南京-green</span><span class="when">08:31</span><span class="txt">老师已经不止一次的喊大家抓紧时间上车了</span></div>
+<div class="rm"><span class="who c3">Vasil-武汉</span><span class="when">08:31</span><span class="txt">留够现金，梭哈未来</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">08:36–08:51 · 早上</div><h3>卡尼曼《思考，快与慢》演讲分享</h3><p>08:36南昌的小Peng读财发来大学必听演讲，丹尼尔·卡尼曼亲讲《思考，快与慢》。08:51广州的Belle道谢。投资之外，群里也补一课认知：快思考与慢思考，正是管住手的前提。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c1">南昌 小Peng读财</span><span class="when">08:36</span><span class="txt">丹尼尔·卡尼曼亲讲《思考，快与慢》</span></div>
+<div class="rm"><span class="who c6">广州-Belle</span><span class="when">08:51</span><span class="txt">感谢分享</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">09:32–10:03 · 上午</div><h3>瑞儿新文谈储蓄率，EP11海报再贴</h3><p>09:32山西的瑞儿贴出公众号新文，标题是储蓄率是普通人唯一能完全掌控的变量，写昨晚和儿子聊天、帮他算距离财务自由还有多远。10:00武汉的Vasil说工作稳定、韩信点兵、提前预支未来的工资投入纳指，也是普通人的法宝，随后EP11海报再贴：12月23日晚Chris分享韩信点兵。10:03南昌追光者说期待期待。借贷只概括主题，不写操作细节。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c5">山西一瑞儿</span><span class="when">09:32</span><span class="txt">储蓄率是普通人唯一能完全掌控的变量</span></div>
+<div class="rm"><span class="who c3">Vasil-武汉</span><span class="when">10:00</span><span class="txt">工作稳定，韩信点兵，提前预支未来的工资投入纳指，也是普通人的法宝</span></div>
+<div class="rm"><span class="who c6">南昌追光者</span><span class="when">10:03</span><span class="txt">期待期待</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">11:07–11:19 · 上午</div><h3>《长期买进》电子书：有求必应</h3><p>11:07西安的Maya问群里有《长期买进》的电子书吗。广东的清远学员说电子书库有，11:13苏州的Jeff发来电子版文件，11:15Maya说下载啦，11:17合肥的学员又发来一份。11:18Jeff感叹同学们真实有求必应，Maya说咱这电子书库里面有、自带版本。找书这件事，群里几分钟就办妥了。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c5">西安-Maya</span><span class="when">11:07</span><span class="txt">群里有《长期买进》的pdf书吗</span></div>
+<div class="rm"><span class="who c3">广东清远--定投改变命运</span><span class="when">11:12</span><span class="txt">电子书库有</span></div>
+<div class="rm"><span class="who c1">苏州-Jeff_Xu</span><span class="when">11:18</span><span class="txt">同学们真实有求必应</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">11:21–11:43 · 上午</div><h3>为何以五年为界：AI的起点在哪</h3><p>11:21广东的幸运的大婷问为何老师以五年为界。11:40杭州的兔子猜五年前差不多就是AI的发展起点，随后有了新工具；11:43成都的swagme提醒那是2022年10月才出来的。江苏的何此前还把老师帖子总结成三点：房地产类比、AI是新一轮分化、时间窗口被极度压缩。五年之说，群里认真对了一遍时间线。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c5">广东幸运的大婷</span><span class="when">11:21</span><span class="txt">为何老师以五年为界</span></div>
+<div class="rm"><span class="who c4">杭州-兔子</span><span class="when">11:40</span><span class="txt">五年前差不多就是AI的发展起点？</span></div>
+<div class="rm"><span class="who c6">成都-swagme</span><span class="when">11:43</span><span class="txt">22年10月才出来</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">13:48–15:27 · 下午</div><h3>场内爆发：快回本了，主要是得在场</h3><p>13:48广东的自由之森说今天场内才爆发，江苏的运运说快回本了。15:08河北的学员希望能保持住，15:17辽宁的发发说主要是得在场。15:27湖南的黄大宝问还差多少回本，群里报着各自的进度。跌的时候在场，涨回来才有份。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c4">广东-自由之森</span><span class="when">13:48</span><span class="txt">今天场内才爆发。</span></div>
+<div class="rm"><span class="who c6">江苏运运</span><span class="when">13:48</span><span class="txt">快回本了</span></div>
+<div class="rm"><span class="who c0">发发 辽宁</span><span class="when">15:17</span><span class="txt">主要是得在场</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">15:27–16:09 · 下午</div><h3>每天买的人红了：不敢梭，所以每天买点</h3><p>15:29湖北的Du说自己的账户每天都在买、今天已红，孩子的账户买了后没有动、还亏着。16:05山东的west说我的一直买也全部红了，杭州的Jessi说场内纳指也马上红了、打死不卖，嘉兴的森林说今天扭亏为盈啦。Du补了一句：不是子弹多，是不敢梭，所以每天买点。16:08广东的学员说场外定投肯定不停的。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c3">湖北-Du</span><span class="when">15:29</span><span class="txt">我自己的账户，每天都在买，今天已红</span></div>
+<div class="rm"><span class="who c0">山东 west</span><span class="when">16:05</span><span class="txt">我的一直买也全部红了，今天</span></div>
+<div class="rm"><span class="who c3">湖北-Du</span><span class="when">16:05</span><span class="txt">不是子弹多，是不敢梭，所以每天买点</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">16:09–16:51 · 下午</div><h3>不看盘的日子：岁月静好</h3><p>16:09安徽的晴说今天太阳真好，回来的路上忍不住破戒看了一下账户、红了，不看盘的日子少了许多烦恼。16:48广东的玉玉提醒偶尔还是得看一下，不会大跌会错过补仓的好机会；晴说没有子弹了、所以不看了。16:50山东的west说低位买的场外今晚更新完就红了。看与不看，都是纪律的一部分。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c2">安徽 晴</span><span class="when">16:09</span><span class="txt">不看盘的日子少了许多烦恼！</span></div>
+<div class="rm"><span class="who c5">广东 玉玉</span><span class="when">16:48</span><span class="txt">偶尔还是得看一下，不会大跌会错过补仓的好机会</span></div>
+<div class="rm"><span class="who c0">山东 west</span><span class="when">16:50</span><span class="txt">低位买的场外今晚更新完就红了</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+</div></div>
+<div class="section c6"><div class="sec-head"><span class="sec-num n2">02</span><h2>群内热度排序话题 TOP8</h2><span class="sdesc">HOT</span></div>
+<div class="topic"><h3><span class="rank">1</span>AI算力五年窗口</h3><div class="tags"><span class="tag r">窗口</span><span class="tag b">算力</span></div><div class="meta">08:15–11:43 · 上午</div><p>老师帖子说普通人靠持有QQQ间接持有算力，只剩五年窗口，群里还对了一遍五年从哪算起。</p><div class="quote">留够现金，梭哈未来</div></div>
+<div class="topic"><h3><span class="rank">2</span>场内爆发快回本</h3><div class="tags"><span class="tag g">回本</span><span class="tag y">在场</span></div><div class="meta">13:48–16:51 · 下午</div><p>场内爆发，每天买的人先红，不看盘的人也忍不住看了一眼。</p><div class="quote">主要是得在场</div></div>
+<div class="topic"><h3><span class="rank">3</span>瑞儿谈储蓄率</h3><div class="tags"><span class="tag g">储蓄率</span><span class="tag y">分享</span></div><div class="meta">09:32 · 上午</div><p>瑞儿新文写帮儿子算距离财务自由还有多远，储蓄率是普通人唯一能完全掌控的变量。</p><div class="quote">储蓄率是普通人唯一能完全掌控的变量</div></div>
+<div class="topic"><h3><span class="rank">4</span>EP11韩信点兵</h3><div class="tags"><span class="tag r">分享</span><span class="tag v">现金流</span></div><div class="meta">10:00–10:03 · 上午</div><p>12月23日晚Chris分享，海报再贴，群里说期待。</p><div class="quote">期待期待</div></div>
+<div class="topic"><h3><span class="rank">5</span>长期买进有求必应</h3><div class="tags"><span class="tag b">书籍</span><span class="tag g">电子书库</span></div><div class="meta">11:07–11:19 · 上午</div><p>有人问书，几分钟内电子版就发到群里，电子书库里也有。</p><div class="quote">同学们真实有求必应</div></div>
+<div class="topic"><h3><span class="rank">6</span>卡尼曼快与慢</h3><div class="tags"><span class="tag b">演讲</span><span class="tag v">认知</span></div><div class="meta">08:36–08:51 · 早上</div><p>大学必听演讲分享，思考的快与慢。</p><div class="quote">感谢分享</div></div>
+<div class="topic"><h3><span class="rank">7</span>每天买一点</h3><div class="tags"><span class="tag g">定投</span><span class="tag y">纪律</span></div><div class="meta">15:27–16:09 · 下午</div><p>不敢一次买满，就每天买点，场外定投不停。</p><div class="quote">不是子弹多，是不敢梭，所以每天买点</div></div>
+<div class="topic"><h3><span class="rank">8</span>不看盘岁月静好</h3><div class="tags"><span class="tag v">心态</span><span class="tag g">纪律</span></div><div class="meta">16:09–16:51 · 下午</div><p>没子弹就不看，偶尔看一眼防错过补仓。</p><div class="quote">不看盘的日子少了许多烦恼！</div></div>
+</div>
+
+<div class="section c1"><div class="sec-head"><span class="sec-num n3">03</span><h2>今日群核心观点</h2><span class="sdesc">PRINCIPLES</span></div><ol class="view">
+<li><strong>间接持有算力</strong><span class="muted">南京的green08:22贴出老师帖子。 <span class="hl">仅为群内贴出说法：普通人只能通过持有QQQ等资产，间接持有算力。</span></span></li>
+<li><strong>储蓄率能完全掌控</strong><span class="muted">山西的瑞儿09:32贴出新文标题。 <span class="hl">仅为群内文章说法：储蓄率是普通人唯一能完全掌控的变量。</span></span></li>
+<li><strong>主要是得在场</strong><span class="muted">辽宁的发发15:17接场内爆发的话题。 <span class="hl">仅为群内讨论说法：快回本了，主要是得在场。</span></span></li>
+<li><strong>不敢梭就每天买点</strong><span class="muted">湖北的Du16:05解释自己的买法。 <span class="hl">仅为群内讨论说法：不是子弹多，是不敢梭，所以每天买点。</span></span></li>
+</ol></div>
+
+<div class="section c2"><div class="sec-head"><span class="sec-num n4">04</span><h2>纳指 / 主题相关讨论重点</h2><span class="sdesc">MARKET</span></div><div class="disc">仅作当日群聊事实整理，不构成投资建议，不预测涨跌。</div><ol class="view">
+<li><strong>五年窗口</strong><span class="muted">南京的green08:22贴出老师帖子，广东的幸运的大婷11:21追问为何以五年为界。 <span class="hl">仅为群内贴出说法：未来只剩五年窗口，晚一年就与前一年投资者差距甚大。</span></span></li>
+<li><strong>留够现金</strong><span class="muted">武汉的Vasil08:31接老师帖子。 <span class="hl">仅为群内讨论说法：留够现金，梭哈未来。</span></span></li>
+<li><strong>场内爆发</strong><span class="muted">广东的自由之森13:48报行情，江苏的运运同刻说快回本了。 <span class="hl">仅为群内讨论说法：今天场内才爆发，快回本了。</span></span></li>
+<li><strong>场外定投不停</strong><span class="muted">广东的学员16:08接回本话题。 <span class="hl">仅为群内讨论说法：场外定投肯定不停的。</span></span></li>
+</ol></div>
+
+<div class="section"><div class="sec-head"><span class="sec-num n5">05</span><h2>知识分享 · 书籍分享</h2><span class="sdesc">KNOWLEDGE</span></div><div class="lgrid" style="margin-bottom:14px">
+<div class="litem"><span class="name">《思考，快与慢》演讲</span><span class="plain">卡尼曼亲讲，南昌的小Peng读财早上发来。</span></div>
+<div class="litem"><span class="name">《瑞儿的空间》新文</span><span class="plain">储蓄率是普通人唯一能完全掌控的变量，写帮儿子算财务自由距离。</span></div>
+<div class="litem"><span class="name">《长期买进》</span><span class="plain">周冠男的自制力投资课，电子书库有，群里也发了电子版。</span></div>
+<div class="litem"><span class="name">EP11预告</span><span class="plain">12月23日晚Chris分享韩信点兵。</span></div>
+<div class="litem"><span class="name">老师帖子总结</span><span class="plain">江苏的何把AI分化与五年窗口总结成三点。</span></div>
+</div></div>
+
+<div class="section c3"><div class="sec-head"><span class="sec-num n6">06</span><h2>待大家后续关注问题</h2><span class="sdesc">WATCH</span></div>
+<div style="background:#f5f3ff;border:1px solid #ddd6fe;border-left:3px solid #7c5cd6;border-radius:12px;padding:12px 14px;margin-bottom:14px"><div style="font-weight:800;font-size:14px;color:#5b21b6;margin-bottom:6px">📌 昨日待关注 · 回访</div><div style="font-size:13.5px;color:#4b5563;line-height:1.7">
+① <strong>EP11分享后续</strong> —— 已有进展，10:01海报再贴，10:03南昌追光者说期待期待，12月23日晚分享不变。<br>② <strong>瑞儿公众号后续</strong> —— 已有进展，09:32瑞儿贴出新文谈储蓄率，公众号连着更新。<br>③ <strong>资产配置书分享后续</strong> —— 今日无新消息，今天群里聊的是《长期买进》电子书，未见配置书新反馈。</div></div>
+<ol class="view">
+<li><span class="lbl w">待关注</span><strong>EP11分享后续</strong><span class="muted">2026-12-21新增：12月23日晚Chris分享；后续看当晚反响。</span></li>
+<li><span class="lbl w">待关注</span><strong>瑞儿储蓄率文后续</strong><span class="muted">2026-12-21新增：新文谈储蓄率与儿子财务自由距离；后续看讨论。</span></li>
+<li><span class="lbl w">待关注</span><strong>五年窗口讨论后续</strong><span class="muted">2026-12-21新增：为何以五年为界被追问；后续看老师说法。</span></li>
+<li><span class="lbl w">待关注</span><strong>场内回本后续</strong><span class="muted">2026-12-21新增：场内爆发多人接近回本；后续看走势，群内口径。</span></li>
+<li><span class="lbl w">待关注</span><strong>长期买进阅读后续</strong><span class="muted">2026-12-21新增：电子书已发到群里；后续看读书分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>不看盘纪律后续</strong><span class="muted">2026-12-21新增：没子弹不看盘成共识；后续看执行。</span></li>
+</ol></div>
+
+<div class="section c4"><div class="sec-head"><span class="sec-num n7">07</span><h2>闲聊杂项</h2><span class="sdesc">CHAT</span></div><ol class="view">
+<li><strong>拉朋友进群</strong><span class="muted">11:43惠州的佩琪请山东的专家拉朋友进4群。</span></li>
+<li><strong>太阳真好</strong><span class="muted">16:09安徽的晴说今天太阳真好，账户也红了。</span></li>
+<li><strong>山顶站岗</strong><span class="muted">16:47广东的学员自嘲还在山顶站岗，群里互相打气。</span></li>
+</ol></div>
+<div class="section learn"><div class="sec-head"><span class="sec-num n8">08</span><h2>📚 CLEC 学习资源</h2><span class="sdesc">LEARN</span></div><p class="learn-lead">大家可自行查阅。建议先保存「CLEC 资料中心」这一个入口，日报、电子书、网盘和课程都会在里面持续更新。</p>
+<p class="learn-h" style="margin:12px 0 6px;font-weight:700;color:#0f9d76">资料中心入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 资料中心</span><a href="https://clec888.cn" target="_blank" rel="noopener">https://clec888.cn</a><span class="plain">（资料中心固定入口）</span></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">日报 / 语音入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 群日报快速版</span><a href="https://daily.clec888.cn" target="_blank" rel="noopener">https://daily.clec888.cn</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">资料网盘</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 投资理财频道 百度盘</span><a href="https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC" target="_blank" rel="noopener">https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC</a></div>
+<div class="litem"><span class="name">CLEC官方云端文件</span><a href="https://u.pcloud.link/publink/show?code=Mx3italK" target="_blank" rel="noopener">https://u.pcloud.link/publink/show?code=Mx3italK</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">CLEC 官方推荐</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC James 本人</span><a href="https://x.com/CLEC168" target="_blank" rel="noopener">https://x.com/CLEC168</a></div>
+<div class="litem"><span class="name">CLEC168</span><a href="https://clec168.com/zh" target="_blank" rel="noopener">https://clec168.com/zh</a></div>
+<div class="litem"><span class="name">CLEC 台湾</span><a href="https://clectw.com/" target="_blank" rel="noopener">https://clectw.com/</a></div>
+<div class="litem"><span class="name">乘丰舰长生命舰队</span><a href="https://cfnavi.org/" target="_blank" rel="noopener">https://cfnavi.org/</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">视频与音频</p>
+<div class="lgrid">
+<div class="litem"><span class="name">哔哩哔哩 · CLEC投资理财</span><a href="https://space.bilibili.com/491004348?spm_id_from=333.337.0.0" target="_blank" rel="noopener">https://space.bilibili.com/491004348?spm_id_from=333.337.0.0</a></div>
+<div class="litem"><span class="name">哔哩哔哩 · CLEC168投资理财频道</span><a href="https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click" target="_blank" rel="noopener">https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click</a></div>
+<div class="litem"><span class="name">喜马拉雅 · 听 CLEC 说投资</span><a href="https://xima.tv/1_m6RQX8" target="_blank" rel="noopener">https://xima.tv/1_m6RQX8</a></div>
+<div class="litem"><span class="name">小宇宙 · CLEC投资理财教育学院</span><a href="https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2" target="_blank" rel="noopener">https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2</a></div>
+<div class="litem"><span class="name">腾讯视频号</span><span class="plain">微信视频号「CLEC投资理财」· 公众号「CLEC」</span></div>
+</div>
+<div class="learn-foot">愿我们一同践行 CLEC 理念，坚守长期，持续学习，财富与心灵同步成长，感谢大家配合！<div class="note">备注：群内内容不构成任何投资建议，投资有风险，入市需谨慎。</div></div></div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="foot"><p class="big">富有是天赋，快乐是人权，有钱就买，打死不卖！</p><p class="small">本日报仅作群聊信息整理，不构成任何投资建议，不预测涨跌。📊</p></div>
+
+<div class="source">数据来源：CLEC世界粉丝1群 聊天记录 · 整理时间 2026-12-22 06:00</div>
+</section>
+
+<section class="panel group-panel" data-group="2" id="g-2-1221">
+<div class="hero"><span class="badge">📈 微信群日报 · DAILY</span><h1>CLEC世界粉丝2群日报</h1><div class="sub">James 老师🇨🇳纳指投资粉丝群</div><div class="chips"><span class="chip">📅 2026-12-21</span><span class="chip">⏰ 00:04 ~ 22:48</span><span class="chip">💬 约 620 条消息</span></div></div>
+<div class="slogan">富有是天赋，快乐是人权，有钱就买，打死不卖！</div>
+<div class="audio-bar" style="margin:12px 0;padding:10px 12px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;font-size:14px;color:#0f9d76">🎧 今日语音播报（约4分29秒）· 播报者：云扬<br><audio id="au-2026-12-21-g2" controls preload="none" style="width:100%" src="audio/2026-12-21-g2.mp3"></audio><div class="jump" data-audio="au-2026-12-21-g2"><div class="jtip">👇 点下面任意一段，直接跳到那里听</div><button type="button" class="jseg" data-t="0.0"><span class="jmk" style="background:#0ea5e9">开场</span><span class="jt"><span class="tag g jtm">▶ 0:00</span><h3><span class="jh">今天的全貌</span></h3><p>展开讲四件：冰河期、溢价、卷娃、练字</p></span></button><button type="button" class="jseg" data-t="45.8"><span class="jmk" style="background:#ec4899">第一件</span><span class="jt"><span class="tag g jtm">▶ 0:45</span><h3><span class="jh">冰河期与五年窗口</span></h3><p>结论是：上一代的苦要躲开</p></span></button><button type="button" class="jseg" data-t="87.3"><span class="jmk" style="background:#0f9d76">第二件</span><span class="jt"><span class="tag g jtm">▶ 1:27</span><h3><span class="jh">华夏溢价与回本</span></h3><p>结论是：溢价不要走极端</p></span></button><button type="button" class="jseg" data-t="121.7"><span class="jmk" style="background:#2f6df0">第三件</span><span class="jt"><span class="tag g jtm">▶ 2:01</span><h3><span class="jh">卷娃还是加QQQ</span></h3><p>结论是：钱和关系比成绩重要</p></span></button><button type="button" class="jseg" data-t="164.0"><span class="jmk" style="background:#d99a17">第四件</span><span class="jt"><span class="tag g jtm">▶ 2:44</span><h3><span class="jh">经典语录练字帖</span></h3><p>结论是：分享的人最受益</p></span></button><button type="button" class="jseg" data-t="198.7"><span class="jmk" style="background:#7c5cd6">补充</span><span class="jt"><span class="tag g jtm">▶ 3:18</span><h3><span class="jh">补充几句今天的细节</span></h3><p>群安全、AI周报与账户安全</p></span></button><button type="button" class="jseg" data-t="228.9"><span class="jmk" style="background:#7c5cd6">其余</span><span class="jt"><span class="tag g jtm">▶ 3:48</span><h3><span class="jh">其余几件，一句带过</span></h3><p>年轻人先工作</p></span></button><button type="button" class="jseg" data-t="241.4"><span class="jmk" style="background:#e8590c">回访</span><span class="jt"><span class="tag g jtm">▶ 4:01</span><h3><span class="jh">最后说说回访</span></h3><p>学区房与租房继续聊开，有新进展</p></span></button><button type="button" class="jseg" data-t="251.1"><span class="jmk" style="background:#0b7a5a">收尾</span><span class="jt"><span class="tag g jtm">▶ 4:11</span><h3><span class="jh">收个尾</span></h3><p>账算清，心就稳</p></span></button></div></div>
+<div class="section c5"><div class="sec-head"><span class="sec-num n1">01</span><h2>今日大事记</h2><span class="sdesc">TIMELINE</span></div><div class="tl">
+<div class="ev"><div class="t">07:37–08:58 · 早上</div><h3>日本冰河期与AI五年窗口</h3><p>07:37杭州的Jason贴出日本冰河期世代的帖子：毕业就失业、非正规就业迎来退休，回复里说遵守纪律、好好照顾身体、实现一个个小目标。07:38武汉的幕幕打趣只能渡边太太投资美股了。08:16小猪贴出老师帖子，AI时代普通人靠持有QQQ间接持有算力，只剩五年窗口；08:50深圳的紫紫只回了四个字，还剩五年。上一代的冰河期，和这一代的窗口期，放在同一天早上看。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c1">武汉 幕幕</span><span class="when">07:38</span><span class="txt">只能渡边太太投资美股了</span></div>
+<div class="rm"><span class="who c0">小猪 CLEC</span><span class="when">08:16</span><span class="txt">在AI时代，拥有AI算力的人就会掌控一切。一般人只能通过持有QQQ等资产，间接持有算力</span></div>
+<div class="rm"><span class="who c2">深圳紫紫</span><span class="when">08:50</span><span class="txt">还剩五年</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">09:11–10:16 · 上午</div><h3>海外网站访问异常，群安全须知</h3><p>09:11成都的Sharon说有好用的工具推荐吗、昨晚突然断了，群里互相支招，细节不写。10:00杭州的壹志说今天话题尺度有点大，10:10小猪发来群安全须知：看到敏感内容帮忙提醒撤回、共同守护社群；10:14他说老柴好几个群没了、我们当心。访问异常是小事，群还在是大事。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c0">成都 Sharon</span><span class="when">09:11</span><span class="txt">朋友们，有好用的推荐吗？昨晚突然断了</span></div>
+<div class="rm"><span class="who c5">杭州•壹志</span><span class="when">10:00</span><span class="txt">今天话题尺度有点大</span></div>
+<div class="rm"><span class="who c0">小猪 CLEC</span><span class="when">10:14</span><span class="txt">说是老柴好几个群没了，我们当心</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">10:16–11:20 · 上午</div><h3>AI周报与华夏为什么猛：溢价不要追高</h3><p>10:16深圳的紫紫贴出AI周报，各家助手月活与涨幅一字排开，结论是浪潮没退、竞争加剧，均为贴图口径。10:40湖南的你听得到贴出场内纳指名单，问华夏为什么这么猛；重庆的玉米说有的应该是溢价涨了，成都的夜曲说溢价高的涨幅小。11:15杭州的壹志提醒溢价差距已经收窄、不要追高溢价的，11:20总结投资不要走极端，既不能总盯着溢价，也不能完全忽视溢价。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c2">深圳紫紫</span><span class="when">10:16</span><span class="txt">AI周报 第3期</span></div>
+<div class="rm"><span class="who c0">湖南 你听得到</span><span class="when">10:40</span><span class="txt">华夏为什么这么猛</span></div>
+<div class="rm"><span class="who c5">杭州•壹志</span><span class="when">11:20</span><span class="txt">投资不要走极端，既不能总盯着溢价，也不能完全忽视溢价。</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">11:20–12:10 · 上午到中午</div><h3>回本边缘与账户安全：资金是托管的</h3><p>11:20北京的Allin问资金量堆大后是否需要提高证券户安全性，上海的Gia说不放心可以多分几个账户，11:25苏州的时雨说资金都是托管的、放证券账户比银行定期都安全。另一边回本接力：11:30北京的寒江雪说我回本了，11:58杭州的壹志提醒当你特别想晒收益的时候，一般就意味着最近涨得太多了。12:01广州的心生活说一看大家的聊天热情，就知道行情来了。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c0">北京-Allin</span><span class="when">11:20</span><span class="txt">如果资金量堆到比较大的时候，是否需要提高证券户的安全性</span></div>
+<div class="rm"><span class="who c3">苏州 时雨</span><span class="when">11:25</span><span class="txt">资金都是托管的</span></div>
+<div class="rm"><span class="who c6">北京 寒江雪</span><span class="when">11:30</span><span class="txt">我回本了</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">12:10–13:32 · 中午</div><h3>卷娃还是加QQQ：钱和关系最重要</h3><p>12:10南京的大白洛说买到弹尽粮绝、还要交补课费，一对一简直是烧钱；12:32珠海的Semon算了一笔账，用这钱给娃买纳指，三十年后娃已经超过很多同龄人。12:51小猪说我们还有五年窗口期、给孩子发动机里加满QQQ，孩子是不是学习的料父母搭一下脉就知道了，有时候都在花钱买心安。13:32小猪收束：人生最重要的还是钱和关系，而不是成绩，每个人花期不同。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c2">南京 大白洛</span><span class="when">12:11</span><span class="txt">一对一简直是烧钱</span></div>
+<div class="rm"><span class="who c0">小猪 CLEC</span><span class="when">12:51</span><span class="txt">我们还有5年窗口期、给孩子发动机里加满QQQ</span></div>
+<div class="rm"><span class="who c0">小猪 CLEC</span><span class="when">13:32</span><span class="txt">人生最重要的还是：钱和关系（而不是成绩、每个人花期不同）</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">13:32–14:41 · 下午</div><h3>科学鸡娃与场内大涨：补涨叠加期货涨</h3><p>13:37深圳的奋奋说科学鸡娃成本其实还好，英语语文数学都可以自学，从小要花点钱的就运动而已；13:44上海的kero吐槽理工科教材。14:09江西的Seme问今天场内怎么大涨，14:12郑州的Kream解释周五美股晚上大涨、场内周一需要补涨再叠加今天期货涨。14:21杭州的Jason问这一波回调震荡会有同学掉队吗，苏州的Paul说大概率有的。教育与行情，下午交替上桌。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c6">深圳-奋奋 CLEC</span><span class="when">13:37</span><span class="txt">科学鸡娃，成本其实还好的</span></div>
+<div class="rm"><span class="who c5">江西-Seme</span><span class="when">14:09</span><span class="txt">今天场内怎么大涨</span></div>
+<div class="rm"><span class="who c5">杭州 Jason陈 CLEC</span><span class="when">14:21</span><span class="txt">这一波回调震荡，会有同学掉队嘛</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">14:23–15:40 · 下午</div><h3>五年窗口再追问，AI爆发前夜贴图</h3><p>14:23南京的lemon追问小猪说的五年周期什么意思，14:29灿哥说AI明年会爆发。14:40广州的心生活贴出测算：从第一次定投算起，净值口径与场内价格口径年化差出一截，溢价不是资产本身赚出来的，均为群内测算口径。15:13杭州的GD贴出但斌的时间线图，称现在就是人工智能爆发的前夜，15:23灿哥说赶紧满上。预测归预测，纪律归纪律。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c3">南京-lemon</span><span class="when">14:23</span><span class="txt">小猪说的5年周期什么意思</span></div>
+<div class="rm"><span class="who c3">灿哥 CLEC</span><span class="when">14:29</span><span class="txt">AI 明年会爆发</span></div>
+<div class="rm"><span class="who c6">杭州 GD</span><span class="when">15:13</span><span class="txt">现在就是人工智能爆发的前夜</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">15:40–22:48 · 下午到晚上</div><h3>年轻人先工作，经典语录做成练字帖</h3><p>15:55茂名的李戴烨请教弟弟本科毕业先工作还是读研，山东的默默说能找到工作就先工作、抓紧积累本金，记住老师的话，想改变别人都是神经病，他有他自己的路。18:33海南的阳光灿烂发来自己整理的2018到2026年长篇经典语录全集，18:55深圳的L贴出全球股市百年图，选错国家白干一百年，均为贴图口径。19:09杭州的Jason说少折腾、普通人境内买就行。21:58阳光灿烂又发来练字版语录，22:23说练字修心、远离市场、强化理念、慢慢变富。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c2">山东-默默</span><span class="when">15:55</span><span class="txt">本科毕业如果能找到工作就先工作啊。萝卜多坑少，抓紧积累本金</span></div>
+<div class="rm"><span class="who c0">海南-阳光灿烂</span><span class="when">18:33</span><span class="txt">整理了一份，供大家分享！</span></div>
+<div class="rm"><span class="who c0">海南-阳光灿烂</span><span class="when">22:23</span><span class="txt">练字修心，远离市场，强化理念，禅定投资，慢慢变富！</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+</div></div>
+<div class="section c6"><div class="sec-head"><span class="sec-num n2">02</span><h2>群内热度排序话题 TOP8</h2><span class="sdesc">HOT</span></div>
+<div class="topic"><h3><span class="rank">1</span>卷娃还是加QQQ</h3><div class="tags"><span class="tag r">教育</span><span class="tag g">QQQ</span></div><div class="meta">12:10–13:32 · 中午</div><p>补课学区房烧钱，群里算账：给孩子发动机加满QQQ，钱和关系比成绩重要。</p><div class="quote">人生最重要的还是：钱和关系</div></div>
+<div class="topic"><h3><span class="rank">2</span>AI五年窗口</h3><div class="tags"><span class="tag r">窗口</span><span class="tag b">算力</span></div><div class="meta">08:16–15:40 · 全天</div><p>老师帖子与但斌时间线图同日出现，五年之说被反复追问。</p><div class="quote">还剩五年</div></div>
+<div class="topic"><h3><span class="rank">3</span>华夏溢价不要追高</h3><div class="tags"><span class="tag y">溢价</span><span class="tag g">纪律</span></div><div class="meta">10:40–11:20 · 上午</div><p>华夏涨得猛，群里提醒溢价差距收窄，不要追高，也不能完全忽视。</p><div class="quote">投资不要走极端</div></div>
+<div class="topic"><h3><span class="rank">4</span>回本接力</h3><div class="tags"><span class="tag g">回本</span><span class="tag y">行情</span></div><div class="meta">11:30–14:12 · 中午</div><p>有人回本，有人差几个点，场内补涨叠加期货涨。</p><div class="quote">一看大家的聊天热情，就知道行情来了</div></div>
+<div class="topic"><h3><span class="rank">5</span>日本冰河期</h3><div class="tags"><span class="tag v">世代</span><span class="tag b">贴图</span></div><div class="meta">07:37–07:38 · 早上</div><p>冰河期世代的回复说遵守纪律、照顾身体、实现小目标。</p><div class="quote">只能渡边太太投资美股了</div></div>
+<div class="topic"><h3><span class="rank">6</span>账户安全托管</h3><div class="tags"><span class="tag b">安全</span><span class="tag g">托管</span></div><div class="meta">11:20–11:25 · 上午</div><p>资金量大了放一个户安不安全，群里说资金都是托管的。</p><div class="quote">资金都是托管的</div></div>
+<div class="topic"><h3><span class="rank">7</span>年轻人先工作</h3><div class="tags"><span class="tag v">职业</span><span class="tag g">本金</span></div><div class="meta">15:55–16:23 · 下午</div><p>本科能就业先就业积累本金，想改变别人都是神经病。</p><div class="quote">他有他自己的路</div></div>
+<div class="topic"><h3><span class="rank">8</span>语录练字帖</h3><div class="tags"><span class="tag g">分享</span><span class="tag y">练字</span></div><div class="meta">18:33–22:48 · 晚上</div><p>阳光灿烂整理长篇经典语录全集，还做成描红练字版。</p><div class="quote">练字修心，远离市场，强化理念</div></div>
+</div>
+
+<div class="section c1"><div class="sec-head"><span class="sec-num n3">03</span><h2>今日群核心观点</h2><span class="sdesc">PRINCIPLES</span></div><ol class="view">
+<li><strong>钱和关系最重要</strong><span class="muted">小猪13:32收束卷娃话题。 <span class="hl">仅为群内讨论说法：人生最重要的还是钱和关系，而不是成绩。</span></span></li>
+<li><strong>给孩子加满QQQ</strong><span class="muted">小猪12:51接补课费话题。 <span class="hl">仅为群内讨论说法：还有五年窗口期，给孩子发动机里加满QQQ。</span></span></li>
+<li><strong>想晒收益要警惕</strong><span class="muted">杭州的壹志11:58提醒回本的群里。 <span class="hl">仅为群内讨论说法：当你特别想晒收益显摆一下的时候，一般就意味着最近涨得太多了。</span></span></li>
+<li><strong>想改变别人都是神经病</strong><span class="muted">山东的默默16:21劝茂名的李戴烨。 <span class="hl">仅为群内讨论说法：记住老师的话，想改变别人都是神经病，他有他自己的路。</span></span></li>
+</ol></div>
+
+<div class="section c2"><div class="sec-head"><span class="sec-num n4">04</span><h2>纳指 / 主题相关讨论重点</h2><span class="sdesc">MARKET</span></div><div class="disc">仅作当日群聊事实整理，不构成投资建议，不预测涨跌。</div><ol class="view">
+<li><strong>溢价不要走极端</strong><span class="muted">杭州的壹志11:20总结华夏话题。 <span class="hl">仅为群内讨论说法：既不能总盯着溢价，也不能完全忽视溢价，溢价差别太大的时候不要追高。</span></span></li>
+<li><strong>场内补涨</strong><span class="muted">郑州的Kream14:12解释场内大涨。 <span class="hl">仅为群内讨论说法：周五美股晚上大涨，场内周一需要补涨，再叠加今天期货涨。</span></span></li>
+<li><strong>溢价不是资产赚的</strong><span class="muted">广州的心生活14:40贴出定投测算。 <span class="hl">仅为群内测算口径：溢价不是资产本身赚出来的，一旦溢价回归，年化会降下来。</span></span></li>
+<li><strong>普通人境内买就行</strong><span class="muted">杭州的Jason19:09贴出境内境外讨论后总结。 <span class="hl">仅为群内讨论说法：少折腾，普通人境内买就行。</span></span></li>
+</ol></div>
+
+<div class="section"><div class="sec-head"><span class="sec-num n5">05</span><h2>知识分享 · 书籍分享</h2><span class="sdesc">KNOWLEDGE</span></div><div class="lgrid" style="margin-bottom:14px">
+<div class="litem"><span class="name">日本冰河期帖子</span><span class="plain">杭州的Jason早上贴出，冰河期世代的回复谈纪律与小目标。</span></div>
+<div class="litem"><span class="name">AI周报第3期</span><span class="plain">深圳的紫紫贴出，各家助手月活与涨幅，贴图口径。</span></div>
+<div class="litem"><span class="name">长篇经典语录全集</span><span class="plain">海南的阳光灿烂整理2018到2026年语录，晚上又发练字版。</span></div>
+<div class="litem"><span class="name">全球股市百年图</span><span class="plain">深圳的L贴出，选错国家白干一百年，贴图口径。</span></div>
+<div class="litem"><span class="name">但斌AI时间线图</span><span class="plain">杭州的GD贴出，称现在是人工智能爆发的前夜，贴图口径。</span></div>
+</div></div>
+
+<div class="section c3"><div class="sec-head"><span class="sec-num n6">06</span><h2>待大家后续关注问题</h2><span class="sdesc">WATCH</span></div>
+<div style="background:#f5f3ff;border:1px solid #ddd6fe;border-left:3px solid #7c5cd6;border-radius:12px;padding:12px 14px;margin-bottom:14px"><div style="font-weight:800;font-size:14px;color:#5b21b6;margin-bottom:6px">📌 昨日待关注 · 回访</div><div style="font-size:13.5px;color:#4b5563;line-height:1.7">
+① <strong>EP11分享后续</strong> —— 今日无新消息，今天二群未见EP11新预告，12月23日晚分享待看。<br>② <strong>卖房租房后续</strong> —— 已有进展，12:31南京的大白洛说开支大头是娃和租房，学区房与租房话题继续聊开。<br>③ <strong>经济学读书后续</strong> —— 今日无新消息，今天读书话题在教育与学历，未见凯恩斯与曼昆新分享。</div></div>
+<ol class="view">
+<li><span class="lbl w">待关注</span><strong>EP11分享后续</strong><span class="muted">2026-12-21新增：12月23日晚Chris分享；后续看反响。</span></li>
+<li><span class="lbl w">待关注</span><strong>卷娃教育讨论后续</strong><span class="muted">2026-12-21新增：补课学区房与给孩子加QQQ聊开；后续看分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>华夏溢价后续</strong><span class="muted">2026-12-21新增：华夏涨幅居前、溢价差距收窄；后续看讨论，贴图口径。</span></li>
+<li><span class="lbl w">待关注</span><strong>五年窗口后续</strong><span class="muted">2026-12-21新增：五年周期被追问；后续看老师说法。</span></li>
+<li><span class="lbl w">待关注</span><strong>语录练字使用后续</strong><span class="muted">2026-12-21新增：经典语录全集与练字版已发；后续看使用分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>境内买讨论后续</strong><span class="muted">2026-12-21新增：普通人境内买就行成共识；后续看讨论。</span></li>
+</ol></div>
+
+<div class="section c4"><div class="sec-head"><span class="sec-num n7">07</span><h2>闲聊杂项</h2><span class="sdesc">CHAT</span></div><ol class="view">
+<li><strong>群安全须知</strong><span class="muted">10:10小猪发来安全须知，共同守护社群。</span></li>
+<li><strong>旅居体验人生</strong><span class="muted">18:02天津的学员说以后旅居体验各种人生，冬天去云南和海南。</span></li>
+<li><strong>农村别墅图</strong><span class="muted">17:10群里贴出农村别墅照片，感叹不是每个村都这样。</span></li>
+</ol></div>
+<div class="section learn"><div class="sec-head"><span class="sec-num n8">08</span><h2>📚 CLEC 学习资源</h2><span class="sdesc">LEARN</span></div><p class="learn-lead">大家可自行查阅。建议先保存「CLEC 资料中心」这一个入口，日报、电子书、网盘和课程都会在里面持续更新。</p>
+<p class="learn-h" style="margin:12px 0 6px;font-weight:700;color:#0f9d76">资料中心入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 资料中心</span><a href="https://clec888.cn" target="_blank" rel="noopener">https://clec888.cn</a><span class="plain">（资料中心固定入口）</span></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">日报 / 语音入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 群日报快速版</span><a href="https://daily.clec888.cn" target="_blank" rel="noopener">https://daily.clec888.cn</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">资料网盘</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 投资理财频道 百度盘</span><a href="https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC" target="_blank" rel="noopener">https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC</a></div>
+<div class="litem"><span class="name">CLEC官方云端文件</span><a href="https://u.pcloud.link/publink/show?code=Mx3italK" target="_blank" rel="noopener">https://u.pcloud.link/publink/show?code=Mx3italK</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">CLEC 官方推荐</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC James 本人</span><a href="https://x.com/CLEC168" target="_blank" rel="noopener">https://x.com/CLEC168</a></div>
+<div class="litem"><span class="name">CLEC168</span><a href="https://clec168.com/zh" target="_blank" rel="noopener">https://clec168.com/zh</a></div>
+<div class="litem"><span class="name">CLEC 台湾</span><a href="https://clectw.com/" target="_blank" rel="noopener">https://clectw.com/</a></div>
+<div class="litem"><span class="name">乘丰舰长生命舰队</span><a href="https://cfnavi.org/" target="_blank" rel="noopener">https://cfnavi.org/</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">视频与音频</p>
+<div class="lgrid">
+<div class="litem"><span class="name">哔哩哔哩 · CLEC投资理财</span><a href="https://space.bilibili.com/491004348?spm_id_from=333.337.0.0" target="_blank" rel="noopener">https://space.bilibili.com/491004348?spm_id_from=333.337.0.0</a></div>
+<div class="litem"><span class="name">哔哩哔哩 · CLEC168投资理财频道</span><a href="https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click" target="_blank" rel="noopener">https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click</a></div>
+<div class="litem"><span class="name">喜马拉雅 · 听 CLEC 说投资</span><a href="https://xima.tv/1_m6RQX8" target="_blank" rel="noopener">https://xima.tv/1_m6RQX8</a></div>
+<div class="litem"><span class="name">小宇宙 · CLEC投资理财教育学院</span><a href="https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2" target="_blank" rel="noopener">https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2</a></div>
+<div class="litem"><span class="name">腾讯视频号</span><span class="plain">微信视频号「CLEC投资理财」· 公众号「CLEC」</span></div>
+</div>
+<div class="learn-foot">愿我们一同践行 CLEC 理念，坚守长期，持续学习，财富与心灵同步成长，感谢大家配合！<div class="note">备注：群内内容不构成任何投资建议，投资有风险，入市需谨慎。</div></div></div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="foot"><p class="big">富有是天赋，快乐是人权，有钱就买，打死不卖！</p><p class="small">本日报仅作群聊信息整理，不构成任何投资建议，不预测涨跌。📊</p></div>
+
+<div class="source">数据来源：CLEC世界粉丝2群 聊天记录 · 整理时间 2026-12-22 06:00</div>
+</section>
+
+<section class="panel group-panel" data-group="3" id="g-3-1221">
+<div class="hero"><span class="badge">📈 微信群日报 · DAILY</span><h1>CLEC世界粉丝3群日报</h1><div class="sub">James 老师🇨🇳纳指投资粉丝群</div><div class="chips"><span class="chip">📅 2026-12-21</span><span class="chip">⏰ 08:04 ~ 21:54</span><span class="chip">💬 约 460 条消息</span></div></div>
+<div class="slogan">富有是天赋，快乐是人权，有钱就买，打死不卖！</div>
+<div class="audio-bar" style="margin:12px 0;padding:10px 12px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;font-size:14px;color:#0f9d76">🎧 今日语音播报（约4分30秒）· 播报者：云扬<br><audio id="au-2026-12-21-g3" controls preload="none" style="width:100%" src="audio/2026-12-21-g3.mp3"></audio><div class="jump" data-audio="au-2026-12-21-g3"><div class="jtip">👇 点下面任意一段，直接跳到那里听</div><button type="button" class="jseg" data-t="0.0"><span class="jmk" style="background:#0ea5e9">开场</span><span class="jt"><span class="tag g jtm">▶ 0:00</span><h3><span class="jh">今天的全貌</span></h3><p>展开讲四件：回本、黄金、防空演习、溢价</p></span></button><button type="button" class="jseg" data-t="44.1"><span class="jmk" style="background:#ec4899">第一件</span><span class="jt"><span class="tag g jtm">▶ 0:44</span><h3><span class="jh">一夜回本市价买入</span></h3><p>结论是：最简单的做法最难做到</p></span></button><button type="button" class="jseg" data-t="87.2"><span class="jmk" style="background:#0f9d76">第二件</span><span class="jt"><span class="tag g jtm">▶ 1:27</span><h3><span class="jh">同事聊黄金</span></h3><p>结论是：保本不是赢家，在场才是</p></span></button><button type="button" class="jseg" data-t="123.5"><span class="jmk" style="background:#2f6df0">第三件</span><span class="jt"><span class="tag g jtm">▶ 2:03</span><h3><span class="jh">防空演习</span></h3><p>结论是：配置要经得起极端考验</p></span></button><button type="button" class="jseg" data-t="159.5"><span class="jmk" style="background:#d99a17">第四件</span><span class="jt"><span class="tag g jtm">▶ 2:39</span><h3><span class="jh">别被溢价忽悠</span></h3><p>结论是：只看溢价会错过便宜</p></span></button><button type="button" class="jseg" data-t="195.2"><span class="jmk" style="background:#7c5cd6">补充</span><span class="jt"><span class="tag g jtm">▶ 3:15</span><h3><span class="jh">补充几句今天的细节</span></h3><p>窗口、快乐与八二再平衡</p></span></button><button type="button" class="jseg" data-t="226.9"><span class="jmk" style="background:#7c5cd6">其余</span><span class="jt"><span class="tag g jtm">▶ 3:46</span><h3><span class="jh">其余几件，一句带过</span></h3><p>注册、书与借贷纪律</p></span></button><button type="button" class="jseg" data-t="242.5"><span class="jmk" style="background:#e8590c">回访</span><span class="jt"><span class="tag g jtm">▶ 4:02</span><h3><span class="jh">最后说说回访</span></h3><p>溢价表两次贴出，有新进展</p></span></button><button type="button" class="jseg" data-t="254.3"><span class="jmk" style="background:#0b7a5a">收尾</span><span class="jt"><span class="tag g jtm">▶ 4:14</span><h3><span class="jh">收个尾</span></h3><p>市价买入，先活下来</p></span></button></div></div>
+<div class="section c5"><div class="sec-head"><span class="sec-num n1">01</span><h2>今日大事记</h2><span class="sdesc">TIMELINE</span></div><div class="tl">
+<div class="ev"><div class="t">08:06–09:40 · 早上</div><h3>日报链接打不开，AI五年窗口贴出</h3><p>08:15苏州的梦想起航说连接无法打开，成都的夜曲说无痕模式试试，江东尼提醒复制链接贴到浏览器，湖北的文文说点了能打开的。08:16小猪贴出老师帖子，AI时代普通人靠持有QQQ间接持有算力，只剩五年窗口。09:40泰安的公园前说上涨的时候大家都很安静啊。链接的小插曲过后，群里回到窗口期。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c2">江苏苏州-梦想起航</span><span class="when">08:15</span><span class="txt">连接无法打开</span></div>
+<div class="rm"><span class="who c3">江東尼 Donny CLEC</span><span class="when">08:15</span><span class="txt">複製鏈接貼到瀏覽器</span></div>
+<div class="rm"><span class="who c2">泰安-公園前1987</span><span class="when">09:40</span><span class="txt">上涨的时候大家都很安静啊</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">10:52–11:14 · 上午</div><h3>一夜回本：市价买入最简单</h3><p>10:54成都的Joyce说一夜回本，上海的Alice说自己10月开始建仓、跌最多的时候亏了十多点、现在只亏三个点了。11:03厦门的女乔说市价买入还是更好，因为要等到低点还是不够勇敢，纪律性很重要但一般人都做不到；11:04贵州的Andy说既然终点是月球，在珠穆朗玛峰上车和在马里亚纳海沟上车其实没有什么区别。11:10广东的淑芬说经历过才明白老师一直劝大家市价买入的原因。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c6">成都-JoyceLiu</span><span class="when">10:54</span><span class="txt">一夜回本。</span></div>
+<div class="rm"><span class="who c2">厦门-女乔</span><span class="when">11:03</span><span class="txt">市价买入还是更好，因为要等到低点还是不够勇敢</span></div>
+<div class="rm"><span class="who c4">贵州-Andy</span><span class="when">11:04</span><span class="txt">既然终点是月球，那么在珠穆朗玛峰上车，和在马里亚纳海沟上车，其实没有什么区别。</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">11:14–12:56 · 上午到中午</div><h3>圣诞行情与Signal注册难</h3><p>11:14河南的归途有花问这是圣诞行情要来了吗。11:48河北的任栩廷问Signal怎么注册、手机号收不到验证码，看见群日报里有Signal群想进去看看；12:30小猪发来说明，12:53深圳的reborn说试过多次不行，小猪说多试几次、好事多磨。12:54深圳的leon说用香港手机号可以注册，12:56西雅图的Phily说这是备份群。注册细节不写，只记一句好事多磨。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c7">河南-归途有花</span><span class="when">11:14</span><span class="txt">这是圣诞行情要来了吗</span></div>
+<div class="rm"><span class="who c2">河北-任栩廷</span><span class="when">11:48</span><span class="txt">看见群日报里面有一个signal群，想注册一下进去看一看</span></div>
+<div class="rm"><span class="who c0">小猪 CLEC</span><span class="when">12:54</span><span class="txt">多试几次、signal是这样的好事多磨</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">12:33–13:19 · 中午</div><h3>财富自由是快乐，第一要投资第二要投对</h3><p>12:33甜瓜贴出老师语录图：财富自由之后是快乐自由、是有拒绝的权利，关系是快乐的泉源，关怀跟爱是可以复利的。12:38她又发来复习价值10亿元投资讲座的整理。13:19Alice贴出章节整理，第一要投资、第二要投对，方向错了永远到不了目的地，原则是投资广基型、市值加权的指数基金，而且要选对市场。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c7">甜瓜 CLEC</span><span class="when">12:33</span><span class="txt">财富自由之后，是快乐自由，是有拒绝的权利</span></div>
+<div class="rm"><span class="who c7">甜瓜 CLEC</span><span class="when">12:38</span><span class="txt">复习 James 老师《价值10亿元的投资讲座》</span></div>
+<div class="rm"><span class="who c5">Alice CLEC</span><span class="when">13:19</span><span class="txt">第一要投资，第二要投对。方向错了，永远到不了目的地。</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">13:18–15:12 · 下午</div><h3>被讨厌的勇气与香港认知</h3><p>13:18上海的麦麦问《被讨厌的勇气》有没有电子版，西雅图的Phily发来电子书库让她试试。下午群里聊香港电话卡与银行卡，细节不写；15:11河北的任栩廷感叹接触了投资才发觉各个地方的新作用，以前认为香港是一个旅游的地方，现在才真正理解它是金融中心了，提升了认知。投资先改变的，是看世界的方式。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c5">上海 麦麦</span><span class="when">13:18</span><span class="txt">《被讨厌的勇气》，用PDF版本吗，谢谢</span></div>
+<div class="rm"><span class="who c2">河北-任栩廷</span><span class="when">15:11</span><span class="txt">以前认为香港是一个旅游的地方，现在才真正理解它是金融中心了</span></div>
+<div class="rm"><span class="who c2">河北-任栩廷</span><span class="when">15:12</span><span class="txt">提升了认知</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">15:27–16:10 · 下午</div><h3>同事聊黄金，场内三个点溢价表</h3><p>15:27成都的李女士说办公室同事讨论银行利率一降再降、保本就是赢家、千万不要把钱放在股市，还在讨论什么时候买黄金合适，她心里有点兴奋，感觉自己走在了正确的道路上。15:32上海的静说黄金长期年化只有百分之三多，15:33江苏的nana贴出行情图说保持纪律、不管高低买就完事了。15:36北京的胡克问今天场内直接三个点、情绪哪来的，15:40广东的淑芬贴出溢价表说又没有便宜货了，均为贴图口径。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c4">成都-谁都不想李女士</span><span class="when">15:27</span><span class="txt">感觉自己走在了正确的道路上</span></div>
+<div class="rm"><span class="who c1">江苏-nana</span><span class="when">15:33</span><span class="txt">保持纪律，不管高低买就完事了</span></div>
+<div class="rm"><span class="who c5">广东-淑芬</span><span class="when">15:40</span><span class="txt">又没有便宜货了</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">16:11–18:16 · 下午到晚上</div><h3>卖房买纳指与借贷纪律，认知不够的感叹</h3><p>16:11上海的PeterLi问要不要把自住房卖掉买纳指，广东的Rong说想卖家人不同意、拿到结果再说服家人。随后群里聊借贷计息规则，16:24小星星贴出单利规则说明，渠道与利率细节不写，只记纪律：借钱的事先算清能不能还上。17:32上海的Alice感叹以前认知不够不敢买纳指，18:05她说唯时光追不回来，广东的淑芬接现在知道了就要抓住机会。18:16甜瓜说昨晚长篇听了一半、今晚继续听完、讲得精彩。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c3">上海-PeterLi</span><span class="when">16:11</span><span class="txt">要不要把自住房卖掉，买纳指100ETF？</span></div>
+<div class="rm"><span class="who c5">Alice CLEC</span><span class="when">18:05</span><span class="txt">唯时光追不回来</span></div>
+<div class="rm"><span class="who c7">甜瓜 CLEC</span><span class="when">18:16</span><span class="txt">昨晚长篇听了一半 今晚继续听完 讲的精彩</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">18:30–21:54 · 晚上</div><h3>防空演习与别被溢价忽悠</h3><p>18:30甜瓜回看《理财圣经》提醒防空演习：至少每半年或者一年做一次，检视配置能否经受极端考验，假设明天市场跌去七成我还活着吗。18:47湖北的天香百合问换成招商的是不是更好，18:53天津的陈说大部分人都毁在溢价上了。19:26天津的陈小婷贴出测算图，别被溢价忽悠了、现在买更值，综合估值汇率溢价后相对成本更低，均为贴图口径。20:18广东的Rong问八二再平衡时点兵部分算不算总资产，20:22天津的陈答可以算入总资产、也可以隔离出来，总之要保证还得上。20:31小猪分享二群学员整理的经典语录全集。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c7">甜瓜 CLEC</span><span class="when">18:30</span><span class="txt">防空演习要每半年或者一年做一次，检视一下自己的配置是否有风险</span></div>
+<div class="rm"><span class="who c3">天津-陈</span><span class="when">18:53</span><span class="txt">大部分人都毁在溢价上了</span></div>
+<div class="rm"><span class="who c1">陈小婷-天津</span><span class="when">19:26</span><span class="txt">光盯着溢价就不敢动手错过了其实很便宜的买入机会</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+</div></div>
+<div class="section c6"><div class="sec-head"><span class="sec-num n2">02</span><h2>群内热度排序话题 TOP8</h2><span class="sdesc">HOT</span></div>
+<div class="topic"><h3><span class="rank">1</span>一夜回本市价买入</h3><div class="tags"><span class="tag g">回本</span><span class="tag r">市价</span></div><div class="meta">10:52–11:14 · 上午</div><p>有人一夜回本，群里复盘市价买入最简单，等低点不够勇敢。</p><div class="quote">市价买入还是更好</div></div>
+<div class="topic"><h3><span class="rank">2</span>别被溢价忽悠</h3><div class="tags"><span class="tag y">溢价</span><span class="tag b">测算</span></div><div class="meta">15:40–19:26 · 下午到晚上</div><p>溢价表与综合成本测算同日出现，只看溢价会错过便宜机会。</p><div class="quote">大部分人都毁在溢价上了</div></div>
+<div class="topic"><h3><span class="rank">3</span>防空演习</h3><div class="tags"><span class="tag r">风控</span><span class="tag g">配置</span></div><div class="meta">18:30 · 晚上</div><p>每半年或一年检视配置，假设跌去七成还活着吗。</p><div class="quote">检视一下自己的配置是否有风险</div></div>
+<div class="topic"><h3><span class="rank">4</span>财富自由是快乐</h3><div class="tags"><span class="tag v">关系</span><span class="tag g">快乐</span></div><div class="meta">12:33 · 中午</div><p>老师语录图：有拒绝的权利，关怀跟爱可以复利。</p><div class="quote">关系是快乐的泉源</div></div>
+<div class="topic"><h3><span class="rank">5</span>同事聊黄金</h3><div class="tags"><span class="tag y">黄金</span><span class="tag v">办公室</span></div><div class="meta">15:27–15:40 · 下午</div><p>同事说保本就是赢家、讨论买黄金，她觉得自己走在正确道路上。</p><div class="quote">保持纪律，不管高低买就完事了</div></div>
+<div class="topic"><h3><span class="rank">6</span>Signal注册难</h3><div class="tags"><span class="tag b">备份群</span><span class="tag y">注册</span></div><div class="meta">11:48–12:56 · 中午</div><p>验证码收不到，多试几次，好事多磨。</p><div class="quote">多试几次、好事多磨</div></div>
+<div class="topic"><h3><span class="rank">7</span>卖房与借贷纪律</h3><div class="tags"><span class="tag r">房产</span><span class="tag v">纪律</span></div><div class="meta">16:11–16:24 · 下午</div><p>卖自住房买纳指被家人拦下，借贷先算清能不能还上。</p><div class="quote">拿到结果再说服家人</div></div>
+<div class="topic"><h3><span class="rank">8</span>八二再平衡点兵</h3><div class="tags"><span class="tag b">配置</span><span class="tag g">再平衡</span></div><div class="meta">20:18–20:34 · 晚上</div><p>点兵部分算不算总资产，群里给两种算法，前提是还得上。</p><div class="quote">总之要保证韩信点兵你要还的上</div></div>
+</div>
+
+<div class="section c1"><div class="sec-head"><span class="sec-num n3">03</span><h2>今日群核心观点</h2><span class="sdesc">PRINCIPLES</span></div><ol class="view">
+<li><strong>终点是月球</strong><span class="muted">贵州的Andy11:04接市价买入话题。 <span class="hl">仅为群内讨论说法：既然终点是月球，在珠穆朗玛峰上车和在马里亚纳海沟上车，其实没有什么区别。</span></span></li>
+<li><strong>关怀跟爱可以复利</strong><span class="muted">甜瓜12:33贴出老师语录图。 <span class="hl">仅为群内贴图说法：关系是快乐的泉源，关怀跟爱，是可以复利的。</span></span></li>
+<li><strong>第一要投资第二要投对</strong><span class="muted">Alice13:19贴出章节整理。 <span class="hl">仅为群内整理说法：第一要投资，第二要投对，方向错了永远到不了目的地。</span></span></li>
+<li><strong>防空演习</strong><span class="muted">甜瓜18:30回看《理财圣经》提醒。 <span class="hl">仅为群内读书说法：防空演习至少每半年或者一年做一次，检视配置能否经受极端考验。</span></span></li>
+</ol></div>
+
+<div class="section c2"><div class="sec-head"><span class="sec-num n4">04</span><h2>纳指 / 主题相关讨论重点</h2><span class="sdesc">MARKET</span></div><div class="disc">仅作当日群聊事实整理，不构成投资建议，不预测涨跌。</div><ol class="view">
+<li><strong>市价买入最简单</strong><span class="muted">厦门的女乔11:03复盘回本。 <span class="hl">仅为群内讨论说法：市价买入还是更好，因为要等到低点还是不够勇敢。</span></span></li>
+<li><strong>黄金长期年化低</strong><span class="muted">上海的静15:32接同事聊黄金。 <span class="hl">仅为群内讨论说法：黄金长期拉长来看，年化只有百分之三多。</span></span></li>
+<li><strong>溢价表又没便宜货</strong><span class="muted">广东的淑芬15:40贴出溢价表。 <span class="hl">仅为群内贴图口径：场内纳指溢价普遍在一成多，又没有便宜货了。</span></span></li>
+<li><strong>综合成本现在更低</strong><span class="muted">天津的陈小婷19:26贴出测算图。 <span class="hl">仅为群内贴图口径：综合估值、汇率与溢价，现在买入的相对盈利购买成本更低。</span></span></li>
+</ol></div>
+
+<div class="section"><div class="sec-head"><span class="sec-num n5">05</span><h2>知识分享 · 书籍分享</h2><span class="sdesc">KNOWLEDGE</span></div><div class="lgrid" style="margin-bottom:14px">
+<div class="litem"><span class="name">老师语录图</span><span class="plain">财富自由是快乐自由，甜瓜中午贴出。</span></div>
+<div class="litem"><span class="name">价值10亿元投资讲座整理</span><span class="plain">甜瓜发来三章逐段整理。</span></div>
+<div class="litem"><span class="name">《被讨厌的勇气》</span><span class="plain">上海的麦麦问电子版，电子书库可找。</span></div>
+<div class="litem"><span class="name">《理财圣经》</span><span class="plain">甜瓜回看提醒防空演习。</span></div>
+<div class="litem"><span class="name">长篇经典语录全集</span><span class="plain">小猪分享二群学员整理的语录，群里道谢。</span></div>
+</div></div>
+
+<div class="section c3"><div class="sec-head"><span class="sec-num n6">06</span><h2>待大家后续关注问题</h2><span class="sdesc">WATCH</span></div>
+<div style="background:#f5f3ff;border:1px solid #ddd6fe;border-left:3px solid #7c5cd6;border-radius:12px;padding:12px 14px;margin-bottom:14px"><div style="font-weight:800;font-size:14px;color:#5b21b6;margin-bottom:6px">📌 昨日待关注 · 回访</div><div style="font-size:13.5px;color:#4b5563;line-height:1.7">
+① <strong>招商纳指溢价后续</strong> —— 已有进展，15:40与19:00溢价表两次贴出，18:47还有人问换招商是不是更好。<br>② <strong>学员毕业后续</strong> —— 今日无新消息，今天三群聊回本与溢价，未见毕业话题新进展。<br>③ <strong>智能体邀请后续</strong> —— 已有进展，21:43有人贴出智能体邀请信息，邀请码不写。</div></div>
+<ol class="view">
+<li><span class="lbl w">待关注</span><strong>溢价表后续</strong><span class="muted">2026-12-21新增：溢价表与综合成本测算同日贴出；后续看讨论，贴图口径。</span></li>
+<li><span class="lbl w">待关注</span><strong>防空演习自查后续</strong><span class="muted">2026-12-21新增：每半年或一年检视配置；后续看自查分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>Signal注册后续</strong><span class="muted">2026-12-21新增：注册验证码难收；后续看进群分享，链接不写。</span></li>
+<li><span class="lbl w">待关注</span><strong>八二再平衡后续</strong><span class="muted">2026-12-21新增：点兵部分算不算总资产已答；后续看执行。</span></li>
+<li><span class="lbl w">待关注</span><strong>经典语录全集后续</strong><span class="muted">2026-12-21新增：语录全集分享到三群；后续看使用分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>黄金讨论后续</strong><span class="muted">2026-12-21新增：办公室聊黄金与保本；后续看讨论。</span></li>
+</ol></div>
+
+<div class="section c4"><div class="sec-head"><span class="sec-num n7">07</span><h2>闲聊杂项</h2><span class="sdesc">CHAT</span></div><ol class="view">
+<li><strong>上涨很安静</strong><span class="muted">09:40泰安的公园前说上涨的时候大家都很安静啊。</span></li>
+<li><strong>删软件一招</strong><span class="muted">15:41东莞的炜说看着群里大佬操作，就学到了删软件一招。</span></li>
+<li><strong>时光追不回来</strong><span class="muted">18:05Alice感叹唯时光追不回来，群里互相打气。</span></li>
+</ol></div>
+<div class="section learn"><div class="sec-head"><span class="sec-num n8">08</span><h2>📚 CLEC 学习资源</h2><span class="sdesc">LEARN</span></div><p class="learn-lead">大家可自行查阅。建议先保存「CLEC 资料中心」这一个入口，日报、电子书、网盘和课程都会在里面持续更新。</p>
+<p class="learn-h" style="margin:12px 0 6px;font-weight:700;color:#0f9d76">资料中心入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 资料中心</span><a href="https://clec888.cn" target="_blank" rel="noopener">https://clec888.cn</a><span class="plain">（资料中心固定入口）</span></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">日报 / 语音入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 群日报快速版</span><a href="https://daily.clec888.cn" target="_blank" rel="noopener">https://daily.clec888.cn</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">资料网盘</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 投资理财频道 百度盘</span><a href="https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC" target="_blank" rel="noopener">https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC</a></div>
+<div class="litem"><span class="name">CLEC官方云端文件</span><a href="https://u.pcloud.link/publink/show?code=Mx3italK" target="_blank" rel="noopener">https://u.pcloud.link/publink/show?code=Mx3italK</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">CLEC 官方推荐</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC James 本人</span><a href="https://x.com/CLEC168" target="_blank" rel="noopener">https://x.com/CLEC168</a></div>
+<div class="litem"><span class="name">CLEC168</span><a href="https://clec168.com/zh" target="_blank" rel="noopener">https://clec168.com/zh</a></div>
+<div class="litem"><span class="name">CLEC 台湾</span><a href="https://clectw.com/" target="_blank" rel="noopener">https://clectw.com/</a></div>
+<div class="litem"><span class="name">乘丰舰长生命舰队</span><a href="https://cfnavi.org/" target="_blank" rel="noopener">https://cfnavi.org/</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">视频与音频</p>
+<div class="lgrid">
+<div class="litem"><span class="name">哔哩哔哩 · CLEC投资理财</span><a href="https://space.bilibili.com/491004348?spm_id_from=333.337.0.0" target="_blank" rel="noopener">https://space.bilibili.com/491004348?spm_id_from=333.337.0.0</a></div>
+<div class="litem"><span class="name">哔哩哔哩 · CLEC168投资理财频道</span><a href="https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click" target="_blank" rel="noopener">https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click</a></div>
+<div class="litem"><span class="name">喜马拉雅 · 听 CLEC 说投资</span><a href="https://xima.tv/1_m6RQX8" target="_blank" rel="noopener">https://xima.tv/1_m6RQX8</a></div>
+<div class="litem"><span class="name">小宇宙 · CLEC投资理财教育学院</span><a href="https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2" target="_blank" rel="noopener">https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2</a></div>
+<div class="litem"><span class="name">腾讯视频号</span><span class="plain">微信视频号「CLEC投资理财」· 公众号「CLEC」</span></div>
+</div>
+<div class="learn-foot">愿我们一同践行 CLEC 理念，坚守长期，持续学习，财富与心灵同步成长，感谢大家配合！<div class="note">备注：群内内容不构成任何投资建议，投资有风险，入市需谨慎。</div></div></div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="foot"><p class="big">富有是天赋，快乐是人权，有钱就买，打死不卖！</p><p class="small">本日报仅作群聊信息整理，不构成任何投资建议，不预测涨跌。📊</p></div>
+
+<div class="source">数据来源：CLEC世界粉丝3群 聊天记录 · 整理时间 2026-12-22 06:00</div>
+</section>
+
+<section class="panel group-panel" data-group="4" id="g-4-1221">
+<div class="hero"><span class="badge">📈 微信群日报 · DAILY</span><h1>CLEC花钱的艺术群日报</h1><div class="sub">James 老师🇨🇳纳指投资粉丝群</div><div class="chips"><span class="chip">📅 2026-12-21</span><span class="chip">⏰ 08:04 ~ 22:41</span><span class="chip">💬 约 340 条消息</span></div></div>
+<div class="slogan">富有是天赋，快乐是人权，有钱就买，打死不卖！</div>
+<div class="audio-bar" style="margin:12px 0;padding:10px 12px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;font-size:14px;color:#0f9d76">🎧 今日语音播报（约4分31秒）· 播报者：云扬<br><audio id="au-2026-12-21-art" controls preload="none" style="width:100%" src="audio/2026-12-21-art.mp3"></audio><div class="jump" data-audio="au-2026-12-21-art"><div class="jtip">👇 点下面任意一段，直接跳到那里听</div><button type="button" class="jseg" data-t="0.0"><span class="jmk" style="background:#0ea5e9">开场</span><span class="jt"><span class="tag g jtm">▶ 0:00</span><h3><span class="jh">今天的全貌</span></h3><p>展开讲四件：储蓄率、记账、钟摆、书单</p></span></button><button type="button" class="jseg" data-t="41.0"><span class="jmk" style="background:#ec4899">第一件</span><span class="jt"><span class="tag g jtm">▶ 0:40</span><h3><span class="jh">储蓄率与节制</span></h3><p>结论是：节制换自由</p></span></button><button type="button" class="jseg" data-t="79.7"><span class="jmk" style="background:#0f9d76">第二件</span><span class="jt"><span class="tag g jtm">▶ 1:19</span><h3><span class="jh">记账成就</span></h3><p>结论是：不记不知道</p></span></button><button type="button" class="jseg" data-t="117.7"><span class="jmk" style="background:#2f6df0">第三件</span><span class="jt"><span class="tag g jtm">▶ 1:57</span><h3><span class="jh">叔本华的钟摆</span></h3><p>结论是：认出欲望，慢半拍</p></span></button><button type="button" class="jseg" data-t="156.8"><span class="jmk" style="background:#d99a17">第四件</span><span class="jt"><span class="tag g jtm">▶ 2:36</span><h3><span class="jh">心理学书单</span></h3><p>结论是：书单也是关系</p></span></button><button type="button" class="jseg" data-t="197.0"><span class="jmk" style="background:#7c5cd6">补充</span><span class="jt"><span class="tag g jtm">▶ 3:17</span><h3><span class="jh">补充几句今天的细节</span></h3><p>露营、关系消费与阅读工具</p></span></button><button type="button" class="jseg" data-t="229.6"><span class="jmk" style="background:#7c5cd6">其余</span><span class="jt"><span class="tag g jtm">▶ 3:49</span><h3><span class="jh">其余几件，一句带过</span></h3><p>牛排粗粮与新头像</p></span></button><button type="button" class="jseg" data-t="241.5"><span class="jmk" style="background:#e8590c">回访</span><span class="jt"><span class="tag g jtm">▶ 4:01</span><h3><span class="jh">最后说说回访</span></h3><p>瑞儿谈储蓄率，有新进展</p></span></button><button type="button" class="jseg" data-t="253.5"><span class="jmk" style="background:#0b7a5a">收尾</span><span class="jt"><span class="tag g jtm">▶ 4:13</span><h3><span class="jh">收个尾</span></h3><p>节制、记账、慢半拍、读书</p></span></button></div></div>
+<div class="section c5"><div class="sec-head"><span class="sec-num n1">01</span><h2>今日大事记</h2><span class="sdesc">TIMELINE</span></div><div class="tl">
+<div class="ev"><div class="t">09:53–10:20 · 上午</div><h3>露营寿喜锅与储蓄率：节制换自由</h3><p>09:53成都的园艺师说好了我去露营了、这次芝士放两片，摆盘防止粘锅底。09:57青岛的淑芬把话题拉回储蓄率：提高储蓄率会不会降低现有生活品质、为未来早日退休值不值。10:00山西的瑞儿说可以努力提高主动收入、砍掉不必要的支出、好好梳理收入和支出。10:05金鱼说曾有几年攒下工资的大部分、迅速攒下第一桶金，分享纪录片与整理书。10:14天津的陈小婷说节制十几年就换来几十年的自由和幸福，切勿落入消费主义陷阱。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c3">成都一世纪末的园艺师</span><span class="when">09:53</span><span class="txt">好了，我去露营了，这次芝士放两片</span></div>
+<div class="rm"><span class="who c5">山西一瑞儿</span><span class="when">10:00</span><span class="txt">提高储蓄率，可以努力提高主动收入，砍掉不必要的支出</span></div>
+<div class="rm"><span class="who c1">陈小婷-天津</span><span class="when">10:14</span><span class="txt">节制十几年，就换来几十年的自由和幸福</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">10:20–11:04 · 上午</div><h3>储蓄率表与记账：不记不知道</h3><p>10:22天津的陈小婷贴出储蓄率表，储蓄额越高、收益率差异的影响越小，均为贴图口径。10:29金鱼说我是认识老师以后才开始花钱的，10:34成都的园艺师说投资指数基金本质上就是一种延时满足。10:40山东的默默贴出记账成就，天津的树下有安处记账三千多天，10:53长沙的柯言说直到遇到CLEC才知道乱花的每一分钱都是以自由为代价。北京的暖暖总结：不记不知道，一记吓一跳。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c1">陈小婷-天津</span><span class="when">10:22</span><span class="txt">储蓄额越高，收益率差异的影响越小</span></div>
+<div class="rm"><span class="who c4">金鱼 Clec</span><span class="when">10:29</span><span class="txt">我是认识老师以后才开始花钱的</span></div>
+<div class="rm"><span class="who c7">柯言一长沙</span><span class="when">10:53</span><span class="txt">乱花的每一分钱都是以自由为代价</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">11:04–11:33 · 上午</div><h3>关系消费值得花，带家人一起定投</h3><p>11:04天津的树下有安处说加入CLEC之后知道未来都会很有钱，提高娃或者自己的开销该花花、未来钱用不完、心灵很自由。11:09山东的默默说凡是能促进关系的消费都愿意去做，自己可花可不花的还是省下用来定投。11:23安徽的南楠说只要熬过五年我们就自由了，11:24上海的Fiona说带妹妹每天小额定投、慢慢来，默默说女儿每月定投、压岁钱再凑一笔。省自己的，舍得给关系的。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c5">天津-树下有安处</span><span class="when">11:04</span><span class="txt">未来钱用不完，心灵很自由现在</span></div>
+<div class="rm"><span class="who c2">默默-山东</span><span class="when">11:09</span><span class="txt">凡是能促进关系的消费我都愿意去做</span></div>
+<div class="rm"><span class="who c2">南楠-安徽</span><span class="when">11:23</span><span class="txt">只要熬过5年，我们就自由了</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">11:29–13:05 · 上午到中午</div><h3>选择比努力与叔本华的钟摆</h3><p>11:29金华的Yuki贴出北京房价大跌与移民选择的帖子，12:39小猪贴出尔湾朋友卖房投指数的故事，均为贴图口径；12:41北京的Michael提醒人家本来在国内就有钱、多少有点幸存者偏差。13:00长沙的柯言发来读《哲学的故事》叔本华章的长文：人生像钟摆，在痛苦和无聊之间来回摆动，广告和社交媒体专门负责制造缺，想要的时候先认出它、慢半拍人就自由一点。13:03她说伴读陪我读书太方便了。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c6">群管 Michael王 北京</span><span class="when">12:41</span><span class="txt">多少有点幸存者偏差了</span></div>
+<div class="rm"><span class="who c7">柯言一长沙</span><span class="when">13:00</span><span class="txt">人生像钟摆，在痛苦和无聊之间来回摆动</span></div>
+<div class="rm"><span class="who c7">柯言一长沙</span><span class="when">13:03</span><span class="txt">陪我读书太方便了。</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">13:08–14:29 · 下午</div><h3>新头像与Kindle听书</h3><p>13:08安徽的南楠让大家点点新头像，2027年大家一起发财，群里排队拍了拍。13:26小猪说看到金华的Yuki用Kindle、马上去买了一个，手机看书太累、纸质携带不方便；13:29深圳的多金小鳄说所以我用手机就听书、正好闭目养神。13:59天津的树下有安处贴出智能体邀请信息，邀请码不写。14:29Kwok问有没有性价比高的牛排推荐，话题转到吃上。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c2">南楠-安徽</span><span class="when">13:08</span><span class="txt">点我的头像，2027年大家一起发财</span></div>
+<div class="rm"><span class="who c0">小猪 CLEC</span><span class="when">13:26</span><span class="txt">手机看书太累了、纸质携带不方便</span></div>
+<div class="rm"><span class="who c7">深圳-多金小鳄</span><span class="when">13:29</span><span class="txt">所以我用手机就听书，正好闭目养神</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">15:20–18:19 · 下午</div><h3>牛排粗粮与闲置Kindle重出江湖</h3><p>15:20广州的Seth推荐阿根廷牛肉，15:47他说牛排冷冻的好点。15:55深圳的奋奋求推荐米和粗粮，16:02杭州的Steve发来七色糙米。18:19山东的Iris说我把Kindle拿出来用了、闲置了很多年，18:37她说划线笔记都可以、和微信读书一样。吃的与读的，下午都安排上了。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c1">广州 Seth</span><span class="when">15:20</span><span class="txt">阿根廷1920牛肉</span></div>
+<div class="rm"><span class="who c6">深圳-奋奋 CLEC</span><span class="when">15:55</span><span class="txt">大家都吃哪个米或者粗粮？求推荐</span></div>
+<div class="rm"><span class="who c4">山东 Iris</span><span class="when">18:19</span><span class="txt">我把Kindle 拿出来用了，闲置了很多年。</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">18:56–20:15 · 晚上</div><h3>书单日历与心理学书单</h3><p>18:56山东的默默贴出2027十点读书书单日历，冬夜围炉读中国故事、春风拂面她在丛中笑。19:48广东的菠萝求心理学书籍推荐，Kwok推荐《金钱心理学》，19:50西安的Maya推荐《被讨厌的勇气》，金鱼推荐《蛤蟆先生去看心理医生》，19:59深圳的多金小鳄推荐《少有人走的路》。20:08金鱼说课题分离在生活中到处都可以用到。晚上的艺术群，书单排成了队。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c2">默默-山东</span><span class="when">18:56</span><span class="txt">2027十点读书书单</span></div>
+<div class="rm"><span class="who c0">广东 菠萝</span><span class="when">19:48</span><span class="txt">大家有什么不错的心理学书籍推荐吗</span></div>
+<div class="rm"><span class="who c4">金鱼 Clec</span><span class="when">20:08</span><span class="txt">课题分离在生活中到处都可以用到。</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+<div class="ev"><div class="t">20:49–22:41 · 晚上</div><h3>富裕属于口袋装满快乐的人</h3><p>20:49湖北的Du说《少有人走的路》看不懂也看不下去，21:01北京的Michael说不是你的问题、是书的问题，一家之言。21:19长沙的柯言推荐灵性书籍《富裕属于口袋装满快乐的人》，说是枕边书、就是这本加《道德经》；21:30她说今年看了近四十本、收获满满的一年。21:56上海的Cedric推荐《也许你该找个人聊聊》，说比蛤蟆先生好读、很有趣很真实。22:30山东的Iris说《非暴力沟通》也不错。向大家学习多看书，充实精神能量。</p>
+<details><summary><span class="arr">▶</span>💬 查看来龙去脉</summary><div class="orig">
+<div class="rm"><span class="who c7">柯言一长沙</span><span class="when">21:19</span><span class="txt">我推荐一本灵性书籍《富裕属于口袋装满快乐的人》我的爱枕边书</span></div>
+<div class="rm"><span class="who c7">柯言一长沙</span><span class="when">21:30</span><span class="txt">今年看了近40本，快要收尾了</span></div>
+<div class="rm"><span class="who c1">上海~Cedric</span><span class="when">21:56</span><span class="txt">这本书比蛤蟆先生好读，很有趣很真实</span></div>
+<div class="orignote">仅摘录与本话题时间相关的群聊原文，供了解来龙去脉</div></div></details></div>
+</div></div>
+<div class="section c6"><div class="sec-head"><span class="sec-num n2">02</span><h2>群内热度排序话题 TOP8</h2><span class="sdesc">HOT</span></div>
+<div class="topic"><h3><span class="rank">1</span>储蓄率与节制</h3><div class="tags"><span class="tag r">储蓄率</span><span class="tag g">自由</span></div><div class="meta">09:57–10:22 · 上午</div><p>提高储蓄率会不会降低生活品质，群里说砍不必要支出、节制换自由。</p><div class="quote">节制十几年，就换来几十年的自由和幸福</div></div>
+<div class="topic"><h3><span class="rank">2</span>记账成就</h3><div class="tags"><span class="tag g">记账</span><span class="tag y">习惯</span></div><div class="meta">10:34–11:04 · 上午</div><p>记账几百天几千天都有，乱花的每一分钱都是以自由为代价。</p><div class="quote">不记不知道，一记吓一跳</div></div>
+<div class="topic"><h3><span class="rank">3</span>叔本华的钟摆</h3><div class="tags"><span class="tag v">哲学</span><span class="tag b">长文</span></div><div class="meta">13:00–13:03 · 中午</div><p>柯言长文读叔本华：想要时先认出钟摆，慢半拍就自由一点。</p><div class="quote">人生像钟摆，在痛苦和无聊之间来回摆动</div></div>
+<div class="topic"><h3><span class="rank">4</span>心理学书单</h3><div class="tags"><span class="tag b">书籍</span><span class="tag g">心理学</span></div><div class="meta">19:48–20:15 · 晚上</div><p>金钱心理学、被讨厌的勇气、蛤蟆先生、少有人走的路排成队。</p><div class="quote">课题分离在生活中到处都可以用到</div></div>
+<div class="topic"><h3><span class="rank">5</span>关系消费值得花</h3><div class="tags"><span class="tag v">关系</span><span class="tag g">花钱</span></div><div class="meta">11:04–11:09 · 上午</div><p>促进关系的消费愿意花，自己的可花可不花省下定投。</p><div class="quote">未来钱用不完，心灵很自由</div></div>
+<div class="topic"><h3><span class="rank">6</span>带家人定投</h3><div class="tags"><span class="tag g">定投</span><span class="tag y">家人</span></div><div class="meta">11:23–11:33 · 上午</div><p>带妹妹女儿小额定投，熬过五年就自由。</p><div class="quote">只要熬过5年，我们就自由了</div></div>
+<div class="topic"><h3><span class="rank">7</span>选择与幸存者偏差</h3><div class="tags"><span class="tag y">房产</span><span class="tag v">选择</span></div><div class="meta">11:29–12:41 · 中午</div><p>卖房移民投指数的故事很燃，群里提醒幸存者偏差。</p><div class="quote">多少有点幸存者偏差了</div></div>
+<div class="topic"><h3><span class="rank">8</span>Kindle与听书</h3><div class="tags"><span class="tag b">阅读</span><span class="tag g">工具</span></div><div class="meta">13:26–18:37 · 下午</div><p>有人买Kindle，有人听书闭目养神，闲置多年的也拿出来了。</p><div class="quote">我把Kindle拿出来用了，闲置了很多年</div></div>
+</div>
+
+<div class="section c1"><div class="sec-head"><span class="sec-num n3">03</span><h2>今日群核心观点</h2><span class="sdesc">PRINCIPLES</span></div><ol class="view">
+<li><strong>节制换自由</strong><span class="muted">天津的陈小婷10:14接储蓄率话题。 <span class="hl">仅为群内讨论说法：节制十几年，就换来几十年的自由和幸福，切勿落入消费主义陷阱。</span></span></li>
+<li><strong>乱花钱以自由为代价</strong><span class="muted">长沙的柯言10:53谈记账。 <span class="hl">仅为群内讨论说法：乱花的每一分钱都是以自由为代价。</span></span></li>
+<li><strong>认出钟摆慢半拍</strong><span class="muted">长沙的柯言13:00发来叔本华长文。 <span class="hl">仅为群内长文说法：想要的时候先认出它，慢这半拍，人就自由一点。</span></span></li>
+<li><strong>课题分离到处可用</strong><span class="muted">金鱼20:08接心理学书单。 <span class="hl">仅为群内讨论说法：课题分离在生活中到处都可以用到。</span></span></li>
+</ol></div>
+
+<div class="section c2"><div class="sec-head"><span class="sec-num n4">04</span><h2>纳指 / 主题相关讨论重点</h2><span class="sdesc">MARKET</span></div><div class="disc">仅作当日群聊事实整理，不构成投资建议，不预测涨跌。</div><ol class="view">
+<li><strong>储蓄额越高收益率影响越小</strong><span class="muted">天津的陈小婷10:22贴出储蓄率表。 <span class="hl">仅为群内贴图口径：储蓄额越高，收益率差异的影响越小。</span></span></li>
+<li><strong>指数是延时满足</strong><span class="muted">成都的园艺师10:34接记账话题。 <span class="hl">仅为群内讨论说法：投资指数基金本质上就是一种延时满足。</span></span></li>
+<li><strong>关系消费愿意花</strong><span class="muted">山东的默默11:09接花钱话题。 <span class="hl">仅为群内讨论说法：凡是能促进关系的消费都愿意去做，可花可不花的省下用来定投。</span></span></li>
+<li><strong>幸存者偏差提醒</strong><span class="muted">北京的Michael12:41接卖房移民故事。 <span class="hl">仅为群内讨论说法：人家本来在国内就有钱，多少有点幸存者偏差了。</span></span></li>
+</ol></div>
+
+<div class="section"><div class="sec-head"><span class="sec-num n5">05</span><h2>知识分享 · 书籍分享</h2><span class="sdesc">KNOWLEDGE</span></div><div class="lgrid" style="margin-bottom:14px">
+<div class="litem"><span class="name">《无节制的消费》</span><span class="plain">金鱼分享纪录片，看完发现好多消费是被创造出来的。</span></div>
+<div class="litem"><span class="name">《幸福之路》</span><span class="plain">深圳的多金小鳄推荐罗素的书。</span></div>
+<div class="litem"><span class="name">《哲学的故事》叔本华章</span><span class="plain">柯言长文伴读，欲望的钟摆。</span></div>
+<div class="litem"><span class="name">心理学书单</span><span class="plain">金钱心理学、被讨厌的勇气、蛤蟆先生、少有人走的路。</span></div>
+<div class="litem"><span class="name">《富裕属于口袋装满快乐的人》</span><span class="plain">柯言的枕边书，配《道德经》。</span></div>
+</div></div>
+
+<div class="section c3"><div class="sec-head"><span class="sec-num n6">06</span><h2>待大家后续关注问题</h2><span class="sdesc">WATCH</span></div>
+<div style="background:#f5f3ff;border:1px solid #ddd6fe;border-left:3px solid #7c5cd6;border-radius:12px;padding:12px 14px;margin-bottom:14px"><div style="font-weight:800;font-size:14px;color:#5b21b6;margin-bottom:6px">📌 昨日待关注 · 回访</div><div style="font-size:13.5px;color:#4b5563;line-height:1.7">
+① <strong>瑞儿公众号后续</strong> —— 已有进展，10:00瑞儿在群里谈提高储蓄率，新文话题延续到艺术群。<br>② <strong>笔记本选购后续</strong> —— 今日无新消息，今天聊的是Kindle与听书，未见笔记本下单分享。<br>③ <strong>防晒护肤后续</strong> —— 今日无新消息，今天话题在储蓄、记账与书单，未见防晒新分享。</div></div>
+<ol class="view">
+<li><span class="lbl w">待关注</span><strong>储蓄率实践后续</strong><span class="muted">2026-12-21新增：储蓄率与生活品质聊开；后续看实践分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>记账习惯后续</strong><span class="muted">2026-12-21新增：记账成就接力贴出；后续看坚持分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>叔本华伴读后续</strong><span class="muted">2026-12-21新增：哲学的故事伴读长文；后续看下一章。</span></li>
+<li><span class="lbl w">待关注</span><strong>心理学书单后续</strong><span class="muted">2026-12-21新增：心理学书排成队；后续看读后分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>Kindle阅读后续</strong><span class="muted">2026-12-21新增：买Kindle与闲置重用；后续看阅读分享。</span></li>
+<li><span class="lbl w">待关注</span><strong>2027书单后续</strong><span class="muted">2026-12-21新增：十点读书日历书单贴出；后续看选书。</span></li>
+</ol></div>
+
+<div class="section c4"><div class="sec-head"><span class="sec-num n7">07</span><h2>闲聊杂项</h2><span class="sdesc">CHAT</span></div><ol class="view">
+<li><strong>露营寿喜锅</strong><span class="muted">09:53成都的园艺师去露营，芝士放两片，摆盘防粘锅。</span></li>
+<li><strong>新头像发财</strong><span class="muted">13:08安徽的南楠新头像，2027年大家一起发财。</span></li>
+<li><strong>牛排粗粮</strong><span class="muted">15:20起聊阿根廷牛肉与七色糙米，吃也要讲究。</span></li>
+</ol></div>
+<div class="section learn"><div class="sec-head"><span class="sec-num n8">08</span><h2>📚 CLEC 学习资源</h2><span class="sdesc">LEARN</span></div><p class="learn-lead">大家可自行查阅。建议先保存「CLEC 资料中心」这一个入口，日报、电子书、网盘和课程都会在里面持续更新。</p>
+<p class="learn-h" style="margin:12px 0 6px;font-weight:700;color:#0f9d76">资料中心入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 资料中心</span><a href="https://clec888.cn" target="_blank" rel="noopener">https://clec888.cn</a><span class="plain">（资料中心固定入口）</span></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">日报 / 语音入口</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 群日报快速版</span><a href="https://daily.clec888.cn" target="_blank" rel="noopener">https://daily.clec888.cn</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">资料网盘</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC 投资理财频道 百度盘</span><a href="https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC" target="_blank" rel="noopener">https://pan.baidu.com/s/19pWM7YRE-vBRbyepB8UBZw?pwd=CLEC</a></div>
+<div class="litem"><span class="name">CLEC官方云端文件</span><a href="https://u.pcloud.link/publink/show?code=Mx3italK" target="_blank" rel="noopener">https://u.pcloud.link/publink/show?code=Mx3italK</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">CLEC 官方推荐</p>
+<div class="lgrid">
+<div class="litem"><span class="name">CLEC James 本人</span><a href="https://x.com/CLEC168" target="_blank" rel="noopener">https://x.com/CLEC168</a></div>
+<div class="litem"><span class="name">CLEC168</span><a href="https://clec168.com/zh" target="_blank" rel="noopener">https://clec168.com/zh</a></div>
+<div class="litem"><span class="name">CLEC 台湾</span><a href="https://clectw.com/" target="_blank" rel="noopener">https://clectw.com/</a></div>
+<div class="litem"><span class="name">乘丰舰长生命舰队</span><a href="https://cfnavi.org/" target="_blank" rel="noopener">https://cfnavi.org/</a></div>
+</div>
+<p class="learn-h" style="margin:14px 0 6px;font-weight:700;color:#0f9d76">视频与音频</p>
+<div class="lgrid">
+<div class="litem"><span class="name">哔哩哔哩 · CLEC投资理财</span><a href="https://space.bilibili.com/491004348?spm_id_from=333.337.0.0" target="_blank" rel="noopener">https://space.bilibili.com/491004348?spm_id_from=333.337.0.0</a></div>
+<div class="litem"><span class="name">哔哩哔哩 · CLEC168投资理财频道</span><a href="https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click" target="_blank" rel="noopener">https://space.bilibili.com/473957263?spm_id_from=333.788.upinfo.detail.click</a></div>
+<div class="litem"><span class="name">喜马拉雅 · 听 CLEC 说投资</span><a href="https://xima.tv/1_m6RQX8" target="_blank" rel="noopener">https://xima.tv/1_m6RQX8</a></div>
+<div class="litem"><span class="name">小宇宙 · CLEC投资理财教育学院</span><a href="https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2" target="_blank" rel="noopener">https://www.xiaoyuzhoufm.com/podcast/69fcaafcb10223f47bb274b2</a></div>
+<div class="litem"><span class="name">腾讯视频号</span><span class="plain">微信视频号「CLEC投资理财」· 公众号「CLEC」</span></div>
+</div>
+<div class="learn-foot">愿我们一同践行 CLEC 理念，坚守长期，持续学习，财富与心灵同步成长，感谢大家配合！<div class="note">备注：群内内容不构成任何投资建议，投资有风险，入市需谨慎。</div></div></div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="foot"><p class="big">富有是天赋，快乐是人权，有钱就买，打死不卖！</p><p class="small">本日报仅作群聊信息整理，不构成任何投资建议，不预测涨跌。📊</p></div>
+
+<div class="source">数据来源：CLEC花钱的艺术群 聊天记录 · 整理时间 2026-12-22 06:00</div>
+</section>
+
+</section>
+<div style="margin:20px 0 6px;background:#ffffff;border:1px solid #a7f3d0;border-radius:18px;padding:24px 20px;text-align:center;box-shadow:0 2px 12px rgba(15,157,118,.08)"><div style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#0f9d76,#10b981);margin-bottom:10px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 5.94 2 11c0 2.72 1.3 5.17 3.38 6.9L4 22l4.4-2.2c1.1.3 2.3.5 3.6.5 5.52 0 10-3.94 10-9s-4.48-9-10-9z" fill="#fff"/><circle cx="8.5" cy="11" r="1.3" fill="#0f9d76"/><circle cx="12" cy="11" r="1.3" fill="#0f9d76"/><circle cx="15.5" cy="11" r="1.3" fill="#0f9d76"/></svg></div><div style="font-size:18px;font-weight:800;color:#0f9d76;margin-bottom:6px">加入 CLEC Signal 交流群</div><div style="font-size:14px;color:#4b5563;margin-bottom:16px">日报之外的讨论，在这里继续。</div><a href="https://is.gd/xV0AdE" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(135deg,#0f9d76,#10b981);color:#fff;font-weight:700;font-size:15px;padding:11px 28px;border-radius:999px;text-decoration:none">加入 Signal 群</a></div>
+</div>
+
+<script>
+(function(){
+  function qs(sel, root){ return (root||document).querySelector(sel); }
+  function qsa(sel, root){ return Array.prototype.slice.call((root||document).querySelectorAll(sel)); }
+  document.addEventListener('play', function(e){
+    var t=e.target;
+    if(!t || t.tagName!=='AUDIO') return;
+    qsa('audio').forEach(function(a){ if(a!==t){ try{ a.pause(); }catch(err){} } });
+  }, true);
+  var nav = qs('#date-tabs');
+  function syncDateNavHeight(){
+    if(!nav) return;
+    var height = Math.ceil(nav.getBoundingClientRect().height);
+    document.documentElement.style.setProperty('--date-nav-height', height + 'px');
+  }
+  function showGroupInDate(dateId, groupId){
+    var datePanel = qs('.date-panel[data-date="'+dateId+'"]');
+    if(!datePanel) return;
+    qsa('.group-tabs button', datePanel).forEach(function(b){
+      b.classList.toggle('active', String(b.getAttribute('data-group')) === String(groupId));
+    });
+    qsa('.group-panel', datePanel).forEach(function(p){
+      p.classList.toggle('active', String(p.getAttribute('data-group')) === String(groupId));
+    });
+  }
+  function showDate(dateId){
+    qsa('#date-tabs button').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-date') === dateId);
+    });
+    qsa('.date-panel').forEach(function(p){
+      p.classList.toggle('active', p.getAttribute('data-date') === dateId);
+    });
+    showGroupInDate(dateId, 1);
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+  qsa('#date-tabs button').forEach(function(b){
+    b.addEventListener('click', function(){ showDate(b.getAttribute('data-date')); syncDateNavHeight(); });
+  });
+  qsa('.group-tabs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var dateId = b.getAttribute('data-date');
+      var groupId = b.getAttribute('data-group');
+      if(dateId) showGroupInDate(dateId, groupId);
+      window.scrollTo({top:0, behavior:'smooth'});
+      syncDateNavHeight();
+    });
+  });
+  syncDateNavHeight();
+  if (window.ResizeObserver && nav) {
+    new ResizeObserver(function(){ syncDateNavHeight(); }).observe(nav);
+  }
+  window.addEventListener('resize', syncDateNavHeight);
+  window.addEventListener('orientationchange', function(){ syncDateNavHeight(); requestAnimationFrame(syncDateNavHeight); });
+})();
+</script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "73dbe8751cab41a19d376c0c9c3c7506"}'></script><script>try{fetch('https://upload.clec888.cn/hit?p='+encodeURIComponent(location.pathname),{mode:'no-cors',keepalive:true})}catch(e){}</script>
+<!--jump-js-v1--><script>
+(function(){document.querySelectorAll('.jump').forEach(function(J){var au=document.getElementById(J.dataset.audio);if(!au)return;
+var S=[].slice.call(J.querySelectorAll('.jseg')),T=S.map(function(b){return +b.dataset.t});
+function mark(f){var t=au.currentTime,i=0;for(var k=0;k<T.length;k++)if(t>=T[k]-0.05)i=k;S.forEach(function(b,k){b.classList.toggle('on',k===i&&(f||t>0||!au.paused))})}
+S.forEach(function(b){b.addEventListener('click',function(){try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}
+document.querySelectorAll('audio').forEach(function(o){if(o!==au&&!o.paused)o.pause()});
+S.forEach(function(x){x.classList.toggle('on',x===b)});var go=function(){au.currentTime=+b.dataset.t;au.play().catch(function(){});mark(true)};
+if(au.readyState<1){au.preload='metadata';au.addEventListener('loadedmetadata',go,{once:true});au.load()}else go()})});
+au.addEventListener('timeupdate',function(){mark()});au.addEventListener('seeked',function(){mark()})})})();
+</script></body></html>
