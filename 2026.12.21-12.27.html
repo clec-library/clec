@@ -183,7 +183,10 @@ summary{min-height:40px}
 .jseg.on .jtm{background:#0f9d76;color:#fff}
 .jseg.on .jtm::after{content:" 正在播"}
 .jseg:focus-visible{outline:2px solid #0f9d76;outline-offset:2px}
-</style><!--overview-css-v2--><style>
+</style><!--overview-css-v3--><style>
+.group-tabs button.overview-tab,.group-tabs button[data-group="0"]{background:linear-gradient(135deg,#fff8e1,#ffecb3);border:1.5px solid #d4a017;color:#7a5a00;box-shadow:0 2px 8px rgba(212,160,23,.18)}
+.group-tabs button.overview-tab.active,.group-tabs button[data-group="0"].active{background:linear-gradient(135deg,#f6c453,#d4a017);border-color:#b8860b;color:#3a2a00;box-shadow:0 6px 16px rgba(212,160,23,.35)}
+
 .transcript{margin:14px 0;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:#fff;overflow:hidden}
 .transcript summary{cursor:pointer;padding:12px 14px;font-weight:800;color:#0b7a5a;font-size:15px;list-style:none;-webkit-tap-highlight-color:transparent}
 .transcript summary::-webkit-details-marker{display:none}
@@ -213,7 +216,7 @@ summary{font-size:13.5px}
 <div class="collection-note">ℹ️ 本周日报合集：默认打开最新一天，点日期可回溯本周每天四群完整日报与语音。</div>
 <nav class="tabs date-tabs" id="date-tabs"><button class="active" data-date="20261221"><span class="short">12-21 周一</span></button></nav>
 <section class="date-panel active" id="date-20261221" data-date="20261221">
-<nav class="tabs group-tabs"><button class="active" data-group="0" data-date="20261221"><span class="short">今日总览</span></button><button data-group="1" data-date="20261221"><span class="short">1群</span></button><button data-group="2" data-date="20261221"><span class="short">2群</span></button><button data-group="3" data-date="20261221"><span class="short">3群</span></button><button data-group="4" data-date="20261221"><span class="short">花钱艺术</span></button></nav>
+<nav class="tabs group-tabs"><button class="active overview-tab" data-group="0" data-date="20261221"><span class="short">今日总览</span></button><button data-group="1" data-date="20261221"><span class="short">1群</span></button><button data-group="2" data-date="20261221"><span class="short">2群</span></button><button data-group="3" data-date="20261221"><span class="short">3群</span></button><button data-group="4" data-date="20261221"><span class="short">花钱艺术</span></button></nav>
 <section class="panel group-panel active" data-group="0" id="g-0-1221">
 <div class="hero"><span class="badge">🧭 今日总览 · OVERVIEW</span><h1>CLEC四群今日总览</h1><div class="sub">James 老师🇨🇳纳指投资粉丝群 · 四群合在一起听</div><div class="chips"><span class="chip">📅 2026-12-21</span><span class="chip">👥 四群合集</span><span class="chip">💬 约1400条消息</span></div></div>
 <div class="slogan">富有是天赋，快乐是人权，有钱就买，打死不卖！</div>
