@@ -978,4 +978,28 @@ try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}
 document.querySelectorAll('audio').forEach(function(o){if(o!==au&&!o.paused)o.pause()});
 var go=function(){au.currentTime=+b.dataset.t;au.play().catch(function(){});au.scrollIntoView({behavior:'smooth',block:'center'})};
 if(au.readyState<1){au.preload='metadata';au.addEventListener('loadedmetadata',go,{once:true});au.load()}else go()})})})();
-</script></body></html>
+</script><!--hit-counter-v1--><script>
+(function(){
+  function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+  function hit(ev){
+    try{
+      var k='clec-hit-'+today()+'-'+ev;
+      if(localStorage.getItem(k))return;
+      localStorage.setItem(k,'1');
+    }catch(e){}
+    try{fetch('https://upload.clec888.cn/hit/'+ev+'?p='+encodeURIComponent(location.pathname),{mode:'no-cors',keepalive:true})}catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('.group-tabs button'):null;
+    if(!b)return;
+    hit('tab-'+(b.getAttribute('data-date')||'')+'-'+(b.getAttribute('data-group')||''));
+  },true);
+  document.addEventListener('play',function(e){
+    var t=e.target;
+    if(!t||t.tagName!=='AUDIO')return;
+    var m=(t.getAttribute('src')||'').match(/(\d{4}-\d{2}-\d{2})-(combined|g1|g2|g3|art)\.mp3/);
+    if(m)hit('play-'+m[1]+'-'+m[2]);
+  },true);
+})();
+</script>
+</body></html>
